@@ -1,9 +1,6 @@
 Nebula Graph is an open source project which provides a high performance, distributed graph database. This article will give a high-level overview of its architecture.
 
-<p align="center">
-  <img src="Nebula Arch.png"/>
-  <br/><br>Nebula Graph Architecture<br>
-</p>
+![Nebula Graph Architecture](https://github.com/vesoft-inc/nebula-docs/blob/master/images/Nebula%20Arch.png)
 
 A fully deployed Nebula Graph cluster contains three services, namely Query Service, Storage Service, and Meta Service. Each service has its own executable binary. These binaries can be deployed either on the same set of hosts, or on different hosts.
 
