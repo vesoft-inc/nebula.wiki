@@ -1,5 +1,3 @@
-# Nebula Graph Architecture Overview #
-
 Nebula Graph is an open source project which provides a high performance, distributed graph database. This article will give a high-level overview of its architecture.
 
 <p align="center">
