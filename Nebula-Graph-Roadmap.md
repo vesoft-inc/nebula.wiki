@@ -1,6 +1,6 @@
 Query Language - nGQL
 - [x] Graph traversal (`GO` statement)
-- [ ] User Define Variables
+- [x] User Define Variables
 - [x] PIPE
 - [x] Field Alias
 - [x] FETCH tag/edge properties
