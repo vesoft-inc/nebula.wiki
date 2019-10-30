@@ -1,14 +1,14 @@
 Query Language - nGQL
-- [ ] Graph traversal (`GO` statement)
+- [x] Graph traversal (`GO` statement)
 - [ ] User Define Variables
-- [ ] PIPE
-- [ ] Field Alias
-- [ ] FETCH tag/edge properties
+- [x] PIPE
+- [x] Field Alias
+- [x] FETCH tag/edge properties
 - [ ] GROUP BY
 - [ ] ORDER BY
-- [ ] Limit
-- [ ] DELETE VERTEX
-- [ ] Get and Update the configuration options of meta/storage/graph
+- [x] Limit
+- [x] DELETE VERTEX
+- [x] Get and Update the configuration options of meta/storage/graph
 
 Geospatial Queries
 - [ ] Nearby
@@ -17,8 +17,10 @@ Geospatial Queries
 - [ ] Intersects
 
 Algorithm
-- [ ] Shortest path
-- [ ] All path
+- [x] Shortest path
+- [ ] Shortest path with filter
+- [x] All path
+- [ ] All path with filter
 
 Official Clients
 - [ ] Cpp
@@ -27,15 +29,15 @@ Official Clients
 - [ ] Go
 
 Storage
-- [ ] PUT/GET interface in storage engine
-- [ ] Scaling out/in
-- [ ] Load balance
+- [x] PUT/GET interface in storage engine
+- [x] Scaling out/in
+- [x] Load balance
 - [ ] Snapshot
 
 Tools
-- [ ] CSV Importer
+- [x] CSV Importer
 - [ ] SST Generator
-- [ ] HDFS Impoter
+- [x] HDFS Impoter
 - [ ] Index
 
 
