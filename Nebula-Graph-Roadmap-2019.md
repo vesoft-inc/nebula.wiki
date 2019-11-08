@@ -1,4 +1,4 @@
-Here's the roadmap for 2019:
+# Here's the roadmap for 2019:
 
 - [x] Graph traversal (`GO` statement)
 - [x] User Define Variables
@@ -13,13 +13,16 @@ Here's the roadmap for 2019:
 - [ ] Index
 - [ ] Slow Query Log
 
-Geospatial Queries
+
+## Geospatial Queries
+
 - [ ] Nearby
 - [ ] Within
 - [ ] Contains
 - [ ] Intersects
 
-Algorithm
+## Algorithm
+
 - [x] Shortest path
 - [ ] Shortest path with filter
 - [x] All path
@@ -27,31 +30,36 @@ Algorithm
 - [ ] Random Walk
 - [ ] Subgraph Identification
 
-Official Clients
+## Official Clients
+
 - [ ] Cpp
 - [ ] Java
 - [ ] Python
 - [ ] Go
 
-Storage
+## Storage
+
 - [x] PUT/GET interface in storage engine
 - [x] Scaling out/in
 - [x] Load balance
 - [ ] Snapshot
 
-Tools
+## Tools
+
 - [x] CSV Importer
 - [ ] SST Generator
 - [x] HDFS Importer
-- [ ] Neo4j Impoter
+- [ ] Neo4j Importer
 - [ ] Ansible
 - [ ] openCypher Support
 - [ ] Spark Support
 - [ ] Prometheus, Grafana
 
 
-CI/CD
+## CI/CD
 - [ ] CI/CD
+- [ ] Benchmark
 
-UI
+## UI
+
 - [ ] Data visualization
