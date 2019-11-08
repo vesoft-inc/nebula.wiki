@@ -45,7 +45,7 @@
 - [x] Load balance
 - [ ] Snapshot
 
-## Tools & Admin
+## Tools && Admin
 
 - [x] CSV Importer
 - [ ] SST Generator
