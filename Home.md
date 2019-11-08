@@ -11,4 +11,4 @@ Welcome to the Nebula Graph wiki!
 - [Nebula Graph Architecture Overview](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Architecture-Overview)
 
 ## Roadmap
-- [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap)
+- [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
