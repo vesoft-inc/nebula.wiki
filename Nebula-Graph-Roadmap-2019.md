@@ -1,14 +1,17 @@
-Query Language - nGQL
+Here's the roadmap for 2019:
+
 - [x] Graph traversal (`GO` statement)
 - [x] User Define Variables
 - [x] PIPE
 - [x] Field Alias
 - [x] FETCH tag/edge properties
 - [ ] GROUP BY
-- [ ] ORDER BY
+- [x] ORDER BY
 - [x] Limit
 - [x] DELETE VERTEX
 - [x] Get and Update the configuration options of meta/storage/graph
+- [ ] Index
+- [ ] Slow Query Log
 
 Geospatial Queries
 - [ ] Nearby
@@ -21,6 +24,8 @@ Algorithm
 - [ ] Shortest path with filter
 - [x] All path
 - [ ] All path with filter
+- [ ] Random Walk
+- [ ] Subgraph Identification
 
 Official Clients
 - [ ] Cpp
@@ -37,9 +42,16 @@ Storage
 Tools
 - [x] CSV Importer
 - [ ] SST Generator
-- [x] HDFS Impoter
-- [ ] Index
+- [x] HDFS Importer
+- [ ] Neo4j Impoter
+- [ ] Ansible
+- [ ] openCypher Support
+- [ ] Spark Support
+- [ ] Prometheus, Grafana
 
 
 CI/CD
 - [ ] CI/CD
+
+UI
+- [ ] Data visualization
