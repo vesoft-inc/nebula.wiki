@@ -40,7 +40,7 @@
 ## Storage
 
 - [x] PUT/GET interface in storage engine
-- [ ] Graph Interface in storage
+- [ ] Graph interface in storage
 - [x] Scaling out/in
 - [x] Load balance
 - [ ] Snapshot
