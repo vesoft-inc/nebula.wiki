@@ -1,9 +1,6 @@
 The query engine is used to process the Nebula Graph Query Language (nGQL) statements. This article gives an architectural overview of the Nebula query engine.
 
-<p align="center">
-  <img src="QE Arch.png"/>
-  <br/><br>Nebula Query Engine Architecture<br>
-</p>
+![Nebula Graph Engine Architecture](https://github.com/vesoft-inc/nebula-docs/blob/master/images/QE%20Arch.png)
 
 Above is the overview chart of the query engine. If you are familiar with the SQL execution engine, this should be no stranger to you. In fact, the Nebula query engine is very similar to the modern SQL execution engine except the query language parser and the real actions in the execution plan.
 
