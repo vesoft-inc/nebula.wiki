@@ -5,7 +5,7 @@
 - [x] PIPE
 - [x] Field Alias
 - [x] FETCH tag/edge properties
-- [ ] GROUP BY
+- [x] GROUP BY
 - [x] ORDER BY
 - [x] Limit
 - [x] DELETE VERTEX
