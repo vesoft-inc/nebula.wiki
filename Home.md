@@ -13,3 +13,4 @@ Welcome to the Nebula Graph wiki!
 
 ## Roadmap
 - [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
+- [Nebula Graph Roadmap RC3](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-RC3)
