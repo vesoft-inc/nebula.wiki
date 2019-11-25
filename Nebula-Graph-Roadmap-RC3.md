@@ -1,20 +1,22 @@
+## Release Date 2019.12.30
+
 - [ ] Index
 - [ ] Fetch Subgraph
 
-Storage
+### Storage
 - [ ] Snapshot
 - [ ] Add Graph interface
 - [ ] Add Remove/Scan interface
 - [ ] Jepsen
 
-Tools
+### Tools
 - [ ] Dumptool
 
-Test
+### Test
 - [ ] Smoke test
 - [ ] Chaos Monkey
 
-Web
+### Web
 - [ ] Support query
 - [ ] Support graph exploration
 - [ ] Support import CSV data from web
