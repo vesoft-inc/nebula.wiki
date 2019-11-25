@@ -1,5 +1,6 @@
 ## Release Date 2019.12.30
 
+### Query Engine
 - [ ] Index
 - [ ] Fetch Subgraph
 
@@ -7,16 +8,16 @@
 - [ ] Snapshot
 - [ ] Add Graph interface
 - [ ] Add Remove/Scan interface
-- [ ] Jepsen
+- [ ] Jepsen 
 
 ### Tools
 - [ ] Dumptool
 
-### Test
-- [ ] Smoke test
-- [ ] Chaos Monkey
+### Test Framework
+- [ ] Regression
+- [ ] Chaos Engineering
 
-### Web
+### UI
 - [ ] Support query
 - [ ] Support graph exploration
 - [ ] Support import CSV data from web
