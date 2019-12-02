@@ -1,11 +1,11 @@
 ## Release Date 2019.12.30
 
 ### Query Engine
-- [ ] Index
 - [ ] Fetch Subgraph
 
 ### Storage
 - [ ] Snapshot
+- [ ] Index
 - [ ] Add Graph interface
 - [ ] Add Remove/Scan interface
 - [ ] Jepsen 
