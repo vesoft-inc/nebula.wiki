@@ -102,6 +102,9 @@ Because the snapshot names are generated automatically with the system timestamp
 
 ![image.png](https://cdn.nlark.com/yuque/0/2019/png/511397/1575513350211-665a99ef-de29-413a-a0f4-5f8ed4c9736d.png#align=left&display=inline&height=799&name=image.png&originHeight=799&originWidth=746&size=159894&status=done&style=none&width=746)
 
+![image.png](https://cdn.nlark.com/yuque/0/2019/png/511397/1575513350211-665a99ef-de29-413a-a0f4-5f8ed4c9736d.png#align=left&display=inline&height=799&name=image.png&originHeight=799&originWidth=746&size=159894&status=done&style=none&width=746)
+
+
 ### 3.2 Create Checkpoint
 
 ![image.png](https://cdn.nlark.com/yuque/0/2019/png/511397/1575513372912-23c64cac-7327-4f1d-b4c4-5d7bc2e1f2c0.png#align=left&display=inline&height=807&name=image.png&originHeight=807&originWidth=746&size=135768&status=done&style=none&width=746)
