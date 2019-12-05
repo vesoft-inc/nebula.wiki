@@ -1,4 +1,3 @@
-# Nebula Graph With Prometheus
 
 ## Introduction to Prometheus
 
