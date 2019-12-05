@@ -14,6 +14,7 @@ Welcome to the Nebula Graph wiki!
 
 ## Feature Introduction
 - [Connect Nebula Graph With Prometheus](https://github.com/vesoft-inc/nebula/wiki/Connect-Nebula-Graph-With-Prometheus)
+- [Nebula Graph Snapshot](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Snapshot)
 ## Roadmap
 - [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
 - [Nebula Graph Roadmap RC3 (2019.12.30)](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-RC3)
