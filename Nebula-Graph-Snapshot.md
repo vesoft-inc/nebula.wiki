@@ -174,7 +174,7 @@ ResultCode NebulaStore::createCheckpoint(GraphSpaceID spaceId, const std::string
 
 ## 5. User Guide
 
-### 5.1 CREATE SNAPSHOT
+### 5.1 Create Snapshot
 
 The `CREATE SNAPSHOT` command creates a snapshot at the current point in time for the whole cluster. The snapshot name is composed of the timestamp of the meta server.
 
