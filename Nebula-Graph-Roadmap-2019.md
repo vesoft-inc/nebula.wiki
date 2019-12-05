@@ -33,9 +33,9 @@
 ## Official Clients
 
 - [ ] Cpp
-- [ ] Java
-- [ ] Python
-- [ ] Go
+- [x] Java
+- [x] Python
+- [x] Go
 
 ## Storage
 
@@ -43,7 +43,7 @@
 - [ ] Graph interface in storage
 - [x] Scaling out/in
 - [x] Load balance
-- [ ] Snapshot
+- [x] Snapshot
 
 ## Tools && Admin
 
