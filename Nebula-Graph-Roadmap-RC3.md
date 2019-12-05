@@ -4,7 +4,7 @@
 - [ ] Fetch Subgraph
 
 ### Storage
-- [ ] Snapshot
+- [x] Snapshot
 - [ ] Index
 - [ ] Add Graph interface
 - [ ] Add Remove/Scan interface
