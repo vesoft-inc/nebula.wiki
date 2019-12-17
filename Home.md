@@ -5,6 +5,7 @@ Welcome to the Nebula Graph wiki!
 ## User Documentation
 - [Nebula Graph Documentation](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/README.md)
 - [Nebula Graph 文档](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-CN/README.md)
+- [FAQ]()
 
 
 ## Architecture and Design
