@@ -1,7 +1,9 @@
-Welcome to the Nebula Graph wiki!
+Welcome to the **Nebula Graph** wiki! The wiki is comprised of the following sections:
 
-## User Documentation
+- User Documentation
 
-## Architecture and Design
+- Architecture and Design
 
-## Roadmap
+- Feature Introduction
+
+- Roadmap
