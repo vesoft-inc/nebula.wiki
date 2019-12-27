@@ -1,7 +1,4 @@
-## Release Date 2019.12.30
-
-### Query Engine
-- [ ] Fetch Subgraph
+## Release Date 2019.1.16
 
 ### Storage
 - [x] Snapshot
