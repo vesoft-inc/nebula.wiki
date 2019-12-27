@@ -1,7 +1,6 @@
 Welcome to the Nebula Graph wiki!
 
 
-
 ## User Documentation
 - [Nebula Graph Documentation](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/README.md)
 - [Nebula Graph 文档](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-CN/README.md)
@@ -14,7 +13,6 @@ Welcome to the Nebula Graph wiki!
 - [Query Engine Overview](https://github.com/vesoft-inc/nebula/wiki/Query-Engine-Overview)
 
 ## Feature Introduction
-
 - [Nebula Graph Snapshot](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Snapshot)
 ## Roadmap
 - [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
