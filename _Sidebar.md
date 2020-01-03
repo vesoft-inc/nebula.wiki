@@ -14,9 +14,8 @@
 ## Feature Introduction
 - [Nebula Graph Snapshot](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Snapshot)
 
-## WhatsUp Weekly
-- [Pick of the 52nd Week in 2019](https://github.com/vesoft-inc/nebula/wiki/Pick-of-the-52nd-Week-in-2019)
-- [Pick of the 1st Week in 2020](https://github.com/vesoft-inc/nebula/wiki/Pick-of-the-1st-Week-in-2020)
+## Weekly Pickup
+- [Weekly Pickup](https://github.com/vesoft-inc/nebula/wiki/Weekly-Pickup)
 
 ## Roadmap
 - [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
