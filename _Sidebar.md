@@ -16,6 +16,8 @@
 
 ## WhatsUp Weekly
 - [Pick of the 52nd Week in 2019](https://github.com/vesoft-inc/nebula/wiki/Pick-of-the-52nd-Week-in-2019)
+- [Pick of the 1st Week in 2020](https://github.com/vesoft-inc/nebula/wiki/Pick-of-the-1st-Week-in-2020)
+
 ## Roadmap
 - [Nebula Graph Roadmap 2019](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2019)
 - [Nebula Graph Roadmap RC3 (2019.12.30)](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-RC3)
