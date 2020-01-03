@@ -6,6 +6,6 @@ Welcome to the **Nebula Graph** wiki! The wiki is comprised of the following sec
 
 - **Feature Introduction**
 
-- **WhatsUp Weekly**
+- **Weekly Pickup**
 
 - **Roadmap**
