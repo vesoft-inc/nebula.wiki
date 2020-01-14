@@ -21,7 +21,7 @@ You can use the GUI to connect **Nebula Graph** services, create schema, import 
 
 - Support Creating Tag/Edge Index
 
-Implemented index in storage and query engine so you can create index for tag/edge. Currently supported index management operations are `SHOW INDEX`, `DESCRIBE INDEX` and `DROP INDEX`. Please refer to cod pr for details. [https://github.com/vesoft-inc/nebula/pull/1360](https://github.com/vesoft-inc/nebula/pull/1360), [https://github.com/vesoft-inc/nebula/pull/1459](https://github.com/vesoft-inc/nebula/pull/1459), [https://github.com/vesoft-inc/nebula/pull/1598](https://github.com/vesoft-inc/nebula/pull/1598)
+Implemented index in storage and query engine so you can create index for tag/edge. Currently supported index management operations are `SHOW INDEX`, `DESCRIBE INDEX` and `DROP INDEX`. Please refer to code pr for details. [https://github.com/vesoft-inc/nebula/pull/1360](https://github.com/vesoft-inc/nebula/pull/1360), [https://github.com/vesoft-inc/nebula/pull/1459](https://github.com/vesoft-inc/nebula/pull/1459), [https://github.com/vesoft-inc/nebula/pull/1598](https://github.com/vesoft-inc/nebula/pull/1598)
 
 ![image](https://user-images.githubusercontent.com/56643819/72133229-e1e4f180-33bb-11ea-95a2-79e3466bb5f4.png)
 
