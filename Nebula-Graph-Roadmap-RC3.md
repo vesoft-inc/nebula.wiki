@@ -1,21 +1,21 @@
-## Release Date 2019.1.16
+## Release Date 2019.1.22
 
 ### Storage
 - [x] Snapshot
-- [ ] Index
-- [ ] Add Graph interface
+- [x] Index
+- [x] Add Graph interface
 - [ ] Add Remove/Scan interface
 - [ ] Jepsen 
 
 ### Tools
-- [ ] Dumptool
+- [x] Dumptool
 
 ### Test Framework
 - [ ] Regression
 - [ ] Chaos Engineering
 
 ### UI
-- [ ] Support query
-- [ ] Support graph exploration
-- [ ] Support import CSV data from web
+- [x] Support query
+- [x] Support graph exploration
+- [x] Support import CSV data from web
 - [ ] Provide hash tool
