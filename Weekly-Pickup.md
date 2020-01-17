@@ -3,11 +3,12 @@ Weekly Pickup will select major product updates from [GitHub](https://github.com
 ## Pick of the 3rd Week in 2020
 
 - Nebula Graph Studio
+
   Nebula Graph Studio is a visualization application that combines data import and graph exploration.
   - Project Repository: https://github.com/vesoft-inc/nebula-web-docker
-  - User Manual: 1. https://github.com/vesoft-inc/nebula-web-docker/blob/master/docs/nebula-graph-studio-user-guide.md
-- Supporting batch scanning interfaces in `storage`. PR: https://github.com/vesoft-inc/nebula/pull/1381
-- Returning vertex ID, edge src, dst and rank in `FETCH PROP`.
+  - User Manual: https://github.com/vesoft-inc/nebula-web-docker/blob/master/docs/nebula-graph-studio-user-guide.md
+- Adding batch scanning interface in `storage`. PR: https://github.com/vesoft-inc/nebula/pull/1381
+- `nGQL`: Returning vertex ID, edge src, dst and rank in `FETCH PROP`.
   ![image](https://user-images.githubusercontent.com/42762957/72588142-52e35680-3932-11ea-9b0c-2ba9a736b24f.png)
   ![image](https://user-images.githubusercontent.com/42762957/72588161-62fb3600-3932-11ea-9d55-182fdca88d60.png)
   
@@ -32,8 +33,8 @@ nebula> FETCH PROP ON is_schoolmate 1016->1017,1016->1018
 ---------------------------------------------------------------------------------------------------------------------
 ```
 
-- Supports inserting data from different sources into the same tag/edge-type. PR: https://github.com/vesoft-inc/nebula/pull/1512
-- Fetch all the properties of the given vertex. PR: https://github.com/vesoft-inc/nebula/pull/1468
+- Supports inserting data from different sources into the same tag/edge-type in Spark Writer. PR: https://github.com/vesoft-inc/nebula/pull/1512
+- `Index`: Supporting fetch all the properties of the given vertex. PR: https://github.com/vesoft-inc/nebula/pull/1468
 
 ## Pick of the 2nd Week in 2020
 
