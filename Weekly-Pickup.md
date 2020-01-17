@@ -25,5 +25,43 @@ Implemented index in storage and query engine so you can create index for tag/ed
 
 ![image](https://user-images.githubusercontent.com/56643819/72133229-e1e4f180-33bb-11ea-95a2-79e3466bb5f4.png)
 
-- `Schema`: Keyword `IF EXISTS` is supported when drop tag/edge-type/space. This keyword automatically detects if the corresponding tag/edge-type/space exists. If it exists, it will be deleted. Otherwise, no tag/edge-type/space is deleted. https://github.com/vesoft-inc/nebula/pull/1505
+- `Schema`: Keyword `IF EXISTS` is supported when dropping tag/edge-type/space. This keyword automatically detects if the corresponding tag/edge-type/space exists. If it exists, it will be deleted. Otherwise, no tag/edge-type/space is deleted. https://github.com/vesoft-inc/nebula/pull/1505
 - `Data import`: Supported asynchronous import, hash and uuid functions in Spark Writer. https://github.com/vesoft-inc/nebula/pull/1405
+
+## Pick of the 3rd Week in 2020
+
+- Nebula Graph Studio
+  Nebula Graph Studio is a visualization application that combines data import and graph exploration.
+  - Project Repository: https://github.com/vesoft-inc/nebula-web-docker
+  - User Manual: 1. https://github.com/vesoft-inc/nebula-web-docker/blob/master/docs/nebula-graph-studio-user-guide.md
+- Supporting batch scanning interfaces in `storage`. PR: https://github.com/vesoft-inc/nebula/pull/1381
+- Returning vertex ID, edge src, dst and rank in `FETCH PROP`.
+  ![image](https://user-images.githubusercontent.com/42762957/72588142-52e35680-3932-11ea-9b0c-2ba9a736b24f.png)
+  ![image](https://user-images.githubusercontent.com/42762957/72588161-62fb3600-3932-11ea-9d55-182fdca88d60.png)
+  
+```
+nebula> FETCH PROP ON person 1016,1017,1018
+=======================================================
+| VertexID | person.name | person.age | person.gender |
+=======================================================
+| 1017     | HeNa        | 11         | female        |
+-------------------------------------------------------
+| 1016     | Sonya       | 11         | male          |
+-------------------------------------------------------
+| 1018     | Tom         | 12         | male          |
+-------------------------------------------------------
+nebula> FETCH PROP ON is_schoolmate 1016->1017,1016->1018
+=====================================================================================================================
+| is_schoolmate._src | is_schoolmate._dst | is_schoolmate._rank | is_schoolmate.start_year | is_schoolmate.end_year |
+=====================================================================================================================
+| 1016               | 1017               | 0                   | 2015                     | 2019                   |
+---------------------------------------------------------------------------------------------------------------------
+| 1016               | 1018               | 0                   | 2014                     | 2019                   |
+---------------------------------------------------------------------------------------------------------------------
+```
+
+- Supports inserting data from different sources into the same tag/edge-type. PR: https://github.com/vesoft-inc/nebula/pull/1512
+- Fetch all the properties of the given vertex. PR: https://github.com/vesoft-inc/nebula/pull/1468
+
+
+  
