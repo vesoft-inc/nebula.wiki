@@ -13,7 +13,7 @@
 
 ## Feature Introduction
 - [Nebula Graph Snapshot](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Snapshot)
-
+- [Storage Balance and Data Migration](https://github.com/vesoft-inc/nebula/wiki/Storage-Balance-and-Data-Migration)
 ## Weekly Pickup
 - [Weekly Pickup](https://github.com/vesoft-inc/nebula/wiki/Weekly-Pickup)
 
