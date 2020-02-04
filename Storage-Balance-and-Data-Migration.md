@@ -1,4 +1,3 @@
-# ⚠️ Storage Balance and Data Migration
 
 ![](https://cdn.nlark.com/yuque/0/2020/png/511397/1580700853013-733cf56b-1b91-4217-bd3e-b3e815c9023c.png#align=left&display=inline&height=994&originHeight=994&originWidth=1492&size=0&status=done&style=none&width=1492)
 
