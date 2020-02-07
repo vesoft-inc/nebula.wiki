@@ -1,5 +1,19 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 6th Week in 2020
+
+- [DB-Engine trend in Feb. 2020](https://db-engines.com/en/ranking/graph+dbms)
+    In general, there is no drastic change in the ranking of the graph database. The top nine are the same. The new tenth is temporal database FaunaDB. **Nebula Graph** is doing well and rises to the 21st.
+    ![image](https://user-images.githubusercontent.com/42762957/73992660-bfc69b00-498a-11ea-8930-ac6810c4bd03.png)
+- RC3 release note
+    Main features and fixes for this release include `dump_tools` to export data by specific filters, graph data exploring tool **Nebula Graph Studio**, and vertex/edge scan interface for OLAP scenarios.
+- `Storage engine`: Supporting assigning results of set operations to variables. PR: https://github.com/vesoft-inc/nebula/pull/1572
+  ![image](https://user-images.githubusercontent.com/42762957/73992694-d2d96b00-498a-11ea-9a50-24b2ceeb83f5.png)
+- `nGQL`: Optimized the performance of multi-step queries. PR: https://github.com/vesoft-inc/nebula/pull/1471
+- `Client`: Added pre-heat function in storage client. PR: https://github.com/vesoft-inc/nebula/pull/1627
+- `Optimization`: Dramatically improved the performance of reverse query by storing edge properties in in/out edges. PR: https://github.com/vesoft-inc/nebula/pull/1717
+- `Documentation`: Added FAQs to compiling. PR: https://github.com/vesoft-inc/nebula/pull/1671
+
 ## Pick of the 3rd Week in 2020
 
 - Nebula Graph Studio
