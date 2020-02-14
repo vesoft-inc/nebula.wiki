@@ -1,4 +1,4 @@
-
+## [How to update Nebula Graph from RC2 to RC3](https://github.com/vesoft-inc/nebula/wiki/How-to-update-Nebula-Graph-from-RC2-to-RC3)
 
 ## User Documentation
 - [Nebula Graph Documentation](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/README.md)
