@@ -1,5 +1,17 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 7th Week in 2020
+
+- The official forum is now LIVE for Nebula Graph users. Join our community [here](https://discuss.nebula-graph.io/).
+- `Monitor`: Added `Nebula Stats Exporter` to collect and send cluster monitor and performance information to Prometheus. We use Grafana as the visualization component. PR: https://github.com/vesoft-inc/nebula-stats-exporter/pull/2
+- `TTL`: Supported TTL to specify the live time. PR:
+  - <https://github.com/vesoft-inc/nebula/pull/1584>
+  - <https://github.com/vesoft-inc/nebula/pull/422>
+
+    ![image](https://user-images.githubusercontent.com/42762957/74515717-195e3500-4f4a-11ea-884c-67a2101b5896.png)
+
+- `OLAP`: Added spark to connect with **Nebula Graph**. PR: https://github.com/vesoft-inc/nebula-java/pull/56
+
 ## Pick of the 6th Week in 2020
 
 - [DB-Engine trend in Feb. 2020](https://db-engines.com/en/ranking/graph+dbms)
