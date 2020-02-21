@@ -1,5 +1,17 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 8th Week in 2020
+
+- Supported index and query properties. You can retrieve vertices or edges with the specific properties. PR: https://github.com/vesoft-inc/nebula/pull/1705
+
+![image](https://user-images.githubusercontent.com/42762957/75020130-0eb51a00-54cd-11ea-86c7-f3fbe5b01044.png)
+
+- `task scheduler`: Added job manager to manage long-time running tasks. Currently flush and compact are supported. You can start/stop/list/recover job. Use the `RECOVER JOB` command to read the failed tasks to the execution queue. PR: https://github.com/vesoft-inc/nebula/pull/1424
+
+![image](https://user-images.githubusercontent.com/42762957/75020441-b9c5d380-54cd-11ea-85ce-1155e263815c.png)
+  
+- `index`: When running `DROP INDEX`, the GC is completed by compaction. PR: https://github.com/vesoft-inc/nebula/pull/1776
+
 ## Pick of the 7th Week in 2020
 
 - The official forum is now LIVE for Nebula Graph users. Join our community [here](https://discuss.nebula-graph.io/).
