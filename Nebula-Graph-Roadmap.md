@@ -1,3 +1,35 @@
+# Here's the roadmap for 2020:
+
+## 2020 H1 RoadMap
+
+- nGQL Features
+  - Index (Q1) - almost done
+  - TTL (Q1) - done
+  - Support truncate space to delete the data inside a space (Q1) - almost done
+  - bidirectional traversal (Q1) - almost done
+  - Sampling (Q1)
+  - OpenCypher (Q2) 
+  - Subgraph (Q2)
+  - String key (Q2)
+  - NULL Support (Q2)
+
+- Query Engine
+  - Profiling (Q2)
+  - Execution Plan (Q2)
+
+- Storage Engine
+  - Task Manager (Q2)
+  - More OLAP Interfaces (Q2)
+- Integrations
+  - Monitor (Q1) - almost done
+  - Kubernetes (Q1)
+
+- SaaS - Nebula Cloud (Q2)
+- Nebula Graph Studio 1.1 (Q1)
+- Session && ACL (Q1)
+- Benchmark (Q2)
+
+
 # Here's the roadmap for 2019:
 
 - [x] Graph traversal (`GO` statement)
