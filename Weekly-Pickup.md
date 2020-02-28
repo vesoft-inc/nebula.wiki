@@ -1,5 +1,45 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 9th Week in 2020
+
+- **2020 H1 RoadMap**
+
+We released the first half-year road map 2020 for **Nebula Graph**. You can see the details on our official forum  `Announcements` section.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1582870893798-3a9ddc07-e403-490a-9311-a2f18f559d61.png#align=left&display=inline&height=358&name=image.png&originHeight=714&originWidth=833&size=83499&status=done&style=none&width=418)
+
+- **The Nebula Graph forum is officially online.**
+
+Since the first announcement two weeks ago, we have officially launched the **Nebula Graph** forum today. We optimized the default page, content classification during the public test to support our users. Feel free to ask your first question on our forum and our developers are there for you 7*24. In the `Announcements` section, you can find the latest news and road map of **Nebula Graph**. Keep yourself updated on the  `Blog` section to know more about the architecture and design behind **Nebula Graph**. Enjoy our forum here: https://discuss.nebula-graph.io/.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1582859178060-68a02d6d-36ce-4cd8-8e46-192044ac90a4.png#align=left&display=inline&height=1221&name=image.png&originHeight=1221&originWidth=1173&size=237378&status=done&style=none&width=1173)
+
+Last but not least, give us your suggestions or feedback on the `Site Feedback` section. Your thoughts matter.
+
+- `benchmarking`: Supported retrieve data on the storage engine via properties with the keyword `LOOKUP`. PR: https://github.com/vesoft-inc/nebula/pull/1738.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1582859988120-bd801ff3-6f68-4eec-81f1-97566adb4194.png#align=left&display=inline&height=192&name=image.png&originHeight=383&originWidth=807&size=56952&status=done&style=none&width=403.5)
+
+```bash
+=====================================================
+ src/storage/test/StorageLookupBenchmark.cpprelative  time/iter  iters/s
+ =====================================================
+ PreciseScan_10000                                          9.65ms   103.65
+ PreciseScan_100                                            5.23ms   191.03
+ PreciseScan_10                                             4.14ms   241.64
+ FilterScan_10                                              1.47s  679.35m
+ =====================================================
+```
+
+- `Graph space`: Supported charset and collate when creating graph spaces. PR: https://github.com/vesoft-inc/nebula/pull/1709. For example:
+
+```bash
+nebula> CREATE SPACE my_space_4(partition_num=10, replica_factor=1, charset = utf8, collate = utf8_bin);
+```
+
+- `benchmarking`: Supported scan in partitions. PR: https://github.com/vesoft-inc/nebula/pull/1807
+
+
 ## Pick of the 8th Week in 2020
 
 - Supported index and query properties. You can retrieve vertices or edges with the specific properties. PR: https://github.com/vesoft-inc/nebula/pull/1705
