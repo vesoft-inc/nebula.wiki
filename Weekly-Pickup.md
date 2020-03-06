@@ -1,5 +1,42 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 10th Week in 2020
+
+- `nGQL`: `GO` supports `BIDIRECT` keyword to traverse the outgoing edge and incoming edge. PR:https://github.com/vesoft-inc/nebula/pull/1740, https://github.com/vesoft-inc/nebula/pull/1752
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1583464404007-4db4fa75-3e9f-40b0-9e49-3c46ba8d1d34.png#align=left&display=inline&height=220&name=image.png&originHeight=392&originWidth=923&size=43789&status=done&style=none&width=519)
+
+```bash
+# syntax
+GO FROM <node_list> OVER <edge_type_list> BIDIRECT WHERE (expression [ AND | OR expression ...])  
+  YIELD [DISTINCT] <return_list>
+# example
+nebula> GO FROM 102 OVER follow BIDIRECT;
+===============
+| follow._dst |
+===============
+| 101         |
+---------------
+| 103         |
+---------------
+| 135         |
+---------------
+```
+
+- `OLAP`: We now support returning the partial results in the `Storage multiGet` interface.
+- `Documentation`: We updated the method on modifying the RocksDB block cache. PR: https://github.com/vesoft-inc/nebula/pull/1829
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1583465334968-9086767a-f2b5-4cc5-af8e-c1dadc4eba07.png#align=left&display=inline&height=184&name=image.png&originHeight=216&originWidth=660&size=31869&status=done&style=none&width=562)
+
+```bash
+# Change rocksdb_block_cache to 1024 MB
+--rocksdb_block_cache = 1024
+# Stop storaged and restart
+/usr/local/nebula/scripts/nebula.service stop storaged
+/usr/local/nebula/scripts/nebula.service start storaged
+```
+
+
 ## Pick of the 9th Week in 2020
 
 - **2020 H1 RoadMap**
