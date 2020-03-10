@@ -23,7 +23,7 @@ nebula> GO FROM 102 OVER follow BIDIRECT;
 ---------------
 ```
 
-- `OLAP`: We now support returning the partial results in the `Storage multiGet` interface.
+- `KV Inferface`: We now support returning the partial results in the `Storage multiGet` interface.
 - `Documentation`: We updated the method on modifying the RocksDB block cache. PR: https://github.com/vesoft-inc/nebula/pull/1829
 
 ![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1583465334968-9086767a-f2b5-4cc5-af8e-c1dadc4eba07.png#align=left&display=inline&height=184&name=image.png&originHeight=216&originWidth=660&size=31869&status=done&style=none&width=562)
