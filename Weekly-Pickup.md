@@ -1,5 +1,33 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+
+## Pick of the 11th Week in 2020
+
+- Reservoir Sampling
+
+Reservoir sampling is used to deal with super vertex in graph. A super vertex is a vertex with a large number of edges. Often you just need some of the edges of such vertices. Now you can truncate with the reservoir sampling algorithm. Based on the algorithm, a certain number of edges are truncated with equal probability from the total n edges.
+
+How to use: Set the `enable_reservoir_sampling` parameter in the configuration file `storaged-conf` to `true` to enable the reservoir sampling. Set the sampling number with the parameter `max_edge_returned_per_vertex`. PR: https://github.com/vesoft-inc/nebula/pull/1746
+
+[image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1584070086956-d2393dc4-3a96-4090-9b0e-927acdf1b356.png#align=left&display=inline&height=98&name=image.png&originHeight=196&originWidth=590&size=21517&status=done&style=none&width=295)
+
+- `Account management`: Supported account management with statements `CREATE USER`, `GRANT ROLE` and `REVOKE ROLE`. There are four roles currently: `GOD`, `ADMIN`, `DBA` and `GUEST`. PR: https://github.com/vesoft-inc/nebula/pull/1842
+
+- `INDEX`: Supported index rebuilding. If data is updated or newly inserted after the index creation, it is necessary to rebuild the indexes in order to ensure that the indexes contain the previously added data. PR: https://github.com/vesoft-inc/nebula/pull/1566
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1584070399049-a989e0c4-1c25-48c9-a4f1-6131e465a803.png#align=left&display=inline&height=79&name=image.png&originHeight=158&originWidth=583&size=27722&status=done&style=none&width=291.5)
+
+```bash
+REBUILD {TAG | EDGE} INDEX <index_name> [OFFLINE]
+```
+
+- `CI/CD`: Integrated the coverage testing tool. PR: https://github.com/vesoft-inc/nebula/pull/1856
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1584070903282-d5595916-ef15-4475-9c36-8ba2de89204f.png#align=left&display=inline&height=397&name=image.png&originHeight=793&originWidth=1165&size=212626&status=done&style=none&width=582.5)
+
+- `k8s`: Simplified Nebula Graph's deployment on Kubernetes via Helm. PR: https://github.com/vesoft-inc/nebula/pull/1473
+
+
 ## Pick of the 10th Week in 2020
 
 - `nGQL`: `GO` supports `BIDIRECT` keyword to traverse the outgoing edge and incoming edge. PR:https://github.com/vesoft-inc/nebula/pull/1740, https://github.com/vesoft-inc/nebula/pull/1752
