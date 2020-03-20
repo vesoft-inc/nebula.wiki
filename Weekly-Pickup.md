@@ -3,6 +3,19 @@ Weekly Pickup will select major product updates from [GitHub](https://github.com
 
 ## Pick of the 11th Week in 2020
 
+- Tricks you must know about the Nebula importer
+
+  We released a post on the FAQs of the Nebula importer to make it easy for you to use the tool. Click [here](https://discuss.nebula-graph.io/t/nebula-csv-go-importer/361) to see the detail.
+
+- `Security`: Supported access control list (ACL). PR: https://github.com/vesoft-inc/nebula/pull/1842. See the example statements in the following picture. Doc PR: https://github.com/vesoft-inc/nebula/pull/1929.
+
+  ![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1584678066576-3d3e3de1-c8f7-4e9e-a25e-0142b3cf303f.png#align=left&display=inline&height=140&name=image.png&originHeight=280&originWidth=644&size=42312&status=done&style=none&width=322)
+
+- `Config`: We added production configurations for **Nebula Graph**. It's suggested to use in production. PR: https://github.com/vesoft-inc/nebula/pull/1908.
+
+
+## Pick of the 11th Week in 2020
+
 - Reservoir Sampling
 
 Reservoir sampling is used to deal with super vertex in graph. A super vertex is a vertex with a large number of edges. Often you just need some of the edges of such vertices. Now you can truncate with the reservoir sampling algorithm. Based on the algorithm, a certain number of edges are truncated with equal probability from the total n edges.
