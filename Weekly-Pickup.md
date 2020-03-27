@@ -1,7 +1,15 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
 
-## Pick of the 11th Week in 2020
+## Pick of the 13th Week in 2020
+
+- `Storage`: Updated the dependent RocksDB version. PR: [https://github.com/vesoft-inc/nebula/pull/1948](https://github.com/vesoft-inc/nebula/pull/1948)、[https://github.com/vesoft-inc/nebula/pull/1953](https://github.com/vesoft-inc/nebula/pull/1953), [https://github.com/vesoft-inc/nebula/pull/1973](https://github.com/vesoft-inc/nebula/pull/1973)
+- `Compilation`: Nebula will exist when compiled on unsupported operation systems. This PR comes from our community, thanks for the contribution. PR: [https://github.com/vesoft-inc/nebula/pull/1951](https://github.com/vesoft-inc/nebula/pull/1951)
+- `Documentation`: Added flush submit example to the job manager doc. PR: [https://github.com/vesoft-inc/nebula/pull/1957](https://github.com/vesoft-inc/nebula/pull/1957). For example:
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1585279957481-c9b8d647-ce40-4d8c-825a-48ee83b168cf.png#align=left&display=inline&height=225&name=image.png&originHeight=450&originWidth=553&size=32399&status=done&style=none&width=276.5)
+
+## Pick of the 12th Week in 2020
 
 - Tricks you must know about the Nebula importer
 
