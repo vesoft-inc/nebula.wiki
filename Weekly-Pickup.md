@@ -1,6 +1,19 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
 
+## Pick of the 14th Week in 2020
+
+- [Released RC4](https://nebula-graph.io/cn/posts/nebula-graph-rc4-release-note/)
+
+The [RC4](https://github.com/vesoft-inc/nebula/releases/tag/v1.0.0-rc4) version supports INDEX, you can query the indexed data with `LOOKUP ON`. RC4 provides space-based access control and ACL authentication. For maitainence, we supported the monitor system by connecting `Nebula Stats Exporter` with Grafana and Prometheus.
+
+- [Rleased Official Site 2.0](https://nebula-graph.io/en/)
+
+We redesigned our official site homepage, adding a blog column to it. We also added labels for our blogs to tag different topics. If you want a new tag, tell us on our [forum](https://discuss.nebula-graph.io/).
+
+- `Install`: We supported customized installation directory. PR: https://github.com/vesoft-inc/nebula/pull/1906.
+- `Storage`: We configured the RocksDB filter policy to decrease the disk reading time and improve query performance. PR: https://github.com/vesoft-inc/nebula/pull/1959.
+
 ## Pick of the 13th Week in 2020
 
 - `Storage`: Updated the dependent RocksDB version. PR: [https://github.com/vesoft-inc/nebula/pull/1948](https://github.com/vesoft-inc/nebula/pull/1948)、[https://github.com/vesoft-inc/nebula/pull/1953](https://github.com/vesoft-inc/nebula/pull/1953), [https://github.com/vesoft-inc/nebula/pull/1973](https://github.com/vesoft-inc/nebula/pull/1973)
