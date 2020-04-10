@@ -1,7 +1,7 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
 
-## Pick of the 14th Week in 2020
+## Pick of the 15th Week in 2020
 
 - [Nebula Graph Studio v1.0.2-beta](https://github.com/vesoft-inc/nebula-web-docker)
 
