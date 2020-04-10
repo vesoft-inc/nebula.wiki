@@ -3,6 +3,37 @@ Weekly Pickup will select major product updates from [GitHub](https://github.com
 
 ## Pick of the 14th Week in 2020
 
+- [Nebula Graph Studio v1.0.2-beta](https://github.com/vesoft-inc/nebula-web-docker)
+
+Nebula Graph Studio is a visualization web application that integrates data import and graph exploration.
+
+The Nebula Graph Studio 1.0.2-beta version supports displaying edge properties and tagging vertices in graph exploration, making the visualization more vivid.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1586491625970-51a7930e-9b76-49e7-aedd-dec0208ce4dc.png#align=left&display=inline&height=806&name=image.png&originHeight=1612&originWidth=1870&size=197378&status=done&style=none&width=935)
+
+- [Poll: What graph QL do you prefer?](https://discuss.nebula-graph.io/t/topic/433)
+
+We posted a poll on Nebula Graph forum this week: What graph QL are you using? At present, Cypher leads Gremlin. What's your opinion? Click the [post](https://discuss.nebula-graph.io/t/topic/433) to tell us.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1586482817054-2f786aac-4d21-4199-a9db-ef4df5b99a7b.png#align=left&display=inline&height=216&name=image.png&originHeight=317&originWidth=517&size=13951&status=done&style=none&width=352)
+
+- `Doc`: Added keywords and reserved words documentation. See the doc [here](https://docs.nebula-graph.io/manual-EN/2.query-language/3.language-structure/keywords-and-reserved-words/).
+
+```bash
+# Non-reserved keywords are permitted as identifiers without quoting. All the non-reserved keywords are automatically converted to lower case. Non-reserved keywords are case-insensitive. Reserved words are permitted as identifiers if you quote them with back quotes such as `AND`.
+
+nebula> CREATE TAG TAG(name string);
+[ERROR (-7)]: SyntaxError: syntax error near `TAG'
+
+nebula> CREATE TAG `TAG` (name string); -- TAG is reserved.
+Execution succeeded
+```
+
+- `bugfix`: Fixed the invalidation of TTL in `FETCH PROP ON` syntax. PR: [https://github.com/vesoft-inc/nebula/pull/1937](https://github.com/vesoft-inc/nebula/pull/1937)
+- `bugfix`: Fixed edge timestamp property can't be assigned with a default value. PR: [https://github.com/vesoft-inc/nebula/pull/2038](https://github.com/vesoft-inc/nebula/pull/2038)
+
+## Pick of the 14th Week in 2020
+
 - [Released RC4](https://nebula-graph.io/cn/posts/nebula-graph-rc4-release-note/)
 
 The [RC4](https://github.com/vesoft-inc/nebula/releases/tag/v1.0.0-rc4) version supports INDEX, you can query the indexed data with `LOOKUP ON`. RC4 provides space-based access control and ACL authentication. For maitainence, we supported the monitor system by connecting `Nebula Stats Exporter` with Grafana and Prometheus.
