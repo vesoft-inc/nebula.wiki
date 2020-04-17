@@ -1,4 +1,3 @@
-# Nebula Graph Contributor Reward Plan
 
 Nebula Graph is an open-source graph database project and we welcome contributions from the community to help users grow. Let's work together to make Nebula Graph a better graph database for the entire community.
 
