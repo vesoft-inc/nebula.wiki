@@ -13,3 +13,4 @@ Welcome to the **Nebula Graph** wiki! The wiki is comprised of the following sec
 
 - **Roadmap**
 - [Contributor Plan](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Contributor-Reward-Plan)
+- [如何为 Nebula Graph 做贡献](https://github.com/vesoft-inc/nebula/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA-Nebula-Graph-%E5%81%9A%E8%B4%A1%E7%8C%AE)
