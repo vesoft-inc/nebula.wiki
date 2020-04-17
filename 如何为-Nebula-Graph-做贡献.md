@@ -1,15 +1,15 @@
-#  如何为 Nebula Graph 做贡献
+# 如何为 Nebula Graph 做贡献
 
 1. [如何做贡献](#%E5%A6%82%E4%BD%95%E5%81%9A%E8%B4%A1%E7%8C%AE)
 1. [积分规则](#%E7%A7%AF%E5%88%86%E8%A7%84%E5%88%99)
 1. [如何兑换积分](#%E5%A6%82%E4%BD%95%E5%85%91%E6%8D%A2%E7%A7%AF%E5%88%86)
 1. [积分表](#%E7%A7%AF%E5%88%86%E8%A1%A8)
 
-### 如何做贡献
+## 如何做贡献
 
 为 Nebula Graph 作贡献有提 `pr` 和 `issue` 两种途径。
 
-#### 提交 pr
+### 提交 pr
 
 1. 在 Nebula Graph 的 GitHub 主页（链接：[https://github.com/vesoft-inc/nebula](https://github.com/vesoft-inc/nebula)） 对项目进行 `Fork`；
 1. 完成 `Fork` 操作之后，克隆 Nebula Graph 现有代码；
@@ -17,11 +17,11 @@
 1. 返回 Fork 的 Nebula Graph 仓的 GitHub 主页，点击 `New pull request` 按钮，pr 的标题为本次变更的内容简述，若本次提交涉及到某个已有 issue 的修复，请在正文中附上该 issue 地址；
 1. pr 提交之后即可获得对应贡献积分，积分参考：[【积分规则】](#%E7%A7%AF%E5%88%86%E8%A7%84%E5%88%99)；
 
-#### 提交 issue
+### 提交 issue
 
 1. 使用以下模版提交 issue，并被 Nebula Graph 官方人员对该 issue 评级，获得对应贡献积分。评级参考：[【等级规则】](#%E7%AD%89%E7%BA%A7%E8%A7%84%E5%88%99)，积分参考：[【积分规则】](#%E7%A7%AF%E5%88%86%E8%A7%84%E5%88%99)；
 
-```bash
+```text
 **Please check the FAQ documentation before raising an issue**
 
 Please check the [FAQ](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/1.overview/2.quick-start/2.FAQ.md) documentation and old issues before raising an issue in case someone has asked the same question that you are asking.
@@ -63,7 +63,7 @@ Nebula Graph 对 GitHub 上的 pr 进行了等级划分，参考 pr 等级表：
 | 0 级 | 发现并修复一个 defect-p1 的 bug | 100 个积分 |
 | 1 级 | 发现并修复一个 defect-p2 的 bug | 50 个积分 |
 | 2 级 | 提交一个代码 pr 并被接受 | 30 个积分 |
-| 3 级 | 发现并修复一个 defect-p3 的 bug / 补充文档信息并被接受 | 5 个积分 |
+| 3 级 | 发现并修复一个 defect-p3 的 bug/补充文档信息并被接受 | 5 个积分 |
 
 除了 pr 之外，Nebula Graph 对 issue 也进行了等级划分，参考 issue 等级表：
 
@@ -84,7 +84,6 @@ Nebula Graph 对所有的 bug 进行了等级划分，参见 bug 等级表：
 ### 如何兑换积分
 
 > 如何兑换礼物：微信私聊官方小助手：**[NebulaGraphbot](https://nebula-blog.azureedge.net/nebula-blog/nbot.png)**，发送  **GitHub 用户名 + 礼物名称和数量 + 姓名 + 电话 + 收货地址** 即可。
-
 > 特殊说明：**Nebula Graph 贴纸** 和 **调试神器小鸭子** 不单发快递，需同其他物品一块邮寄
 
 积分可兑换的礼物包括：Nebula Graph 周边和其他礼品两类。
