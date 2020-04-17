@@ -1,6 +1,34 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
 
+## Pick of the 16th Week in 2020
+
+- [Chinese Forum is Online](https://discuss.nebula-graph.com.cn/)
+
+We separated the Chinese Forum from the English one, the original [domain](https://discuss.nebula-graph.io) is English forum now. What's more, we used new classification and tags for the Chinese Forum to help you find what you want more easily.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1587028904392-4fe3c208-d172-4dd2-b17d-d56e7e6609b8.png#align=left&display=inline&height=475&margin=%5Bobject%20Object%5D&name=image.png&originHeight=950&originWidth=1187&size=210903&status=done&style=none&width=594)
+
+Share your ideas about classifications or tags on our [Forum](https://discuss.nebula-graph.com.cn). Help us improve our community to better serve all the users.
+
+- `Doc`: Added TTL example when creating tag/edgeType. For example:
+
+```ngql
+nebula> CREATE EDGE marriage(location string, since timestamp)
+      TTL_DURATION = 0, TTL_COL = "since"; -- negative or zero, not expire
+
+nebula> CREATE TAG icecream(made timestamp, temperature int)
+      TTL_DURATION = 100, TTL_COL = "made"; --  Data expires after TTL_DURATION
+```
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1587094594985-fefe77d7-8c97-482f-94ad-06ecb0cfde6f.png#align=left&display=inline&height=149&margin=%5Bobject%20Object%5D&name=image.png&originHeight=297&originWidth=772&size=50107&status=done&style=none&width=386)
+
+- `Doc`: We migrated all the docs to a new [repo](https://github.com/vesoft-inc/nebula-docs). Visit our repo or [Doc site](https://docs.nebula-graph.io/).
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1587087653892-4e938952-f5d1-420f-81be-6332eb541f87.png#align=left&display=inline&height=525&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1050&originWidth=1044&size=112401&status=done&style=none&width=522)
+
+- `storage`: If you added a new property column to a tag and create an index for it, then insert data will cause storaged core dump. We fixed it. PR: https://github.com/vesoft-inc/nebula/pull/2073.
+
 ## Pick of the 15th Week in 2020
 
 - [Nebula Graph Studio v1.0.2-beta](https://github.com/vesoft-inc/nebula-web-docker)
