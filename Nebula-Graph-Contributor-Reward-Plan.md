@@ -150,7 +150,7 @@ Below is a list of redeemable gifts:
 
 ![](https://user-images.githubusercontent.com/57335825/79537436-d0933b80-80b4-11ea-85bb-42307fbca360.png)
 
-Please DM ![@NebulaGraph](https://twitter.com/NebulaGraph) on Twitter for gifts
+Please DM [@NebulaGraph](https://twitter.com/NebulaGraph) on Twitter for gifts
 
 ### Credit Change Log
 
