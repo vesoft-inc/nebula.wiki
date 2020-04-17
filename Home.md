@@ -12,3 +12,4 @@ Welcome to the **Nebula Graph** wiki! The wiki is comprised of the following sec
 - **Weekly Pickup**
 
 - **Roadmap**
+- [Contributor Plan](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Contributor-Reward-Plan)
