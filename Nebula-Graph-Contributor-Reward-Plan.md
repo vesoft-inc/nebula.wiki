@@ -1,3 +1,5 @@
+Nebula Graph is an open-source graph database project and we welcome contributions from the community to help users grow. Let's work together to make Nebula Graph a better graph database for the entire community.
+
 <!-- TOC depthFrom:3 depthTo:3 -->
 
 - [Steps to submit a pull request](#steps-to-submit-a-pull-request)
@@ -7,7 +9,6 @@
 - [Credit Change Log](#credit-change-log)
 
 <!-- /TOC -->
-Nebula Graph is an open-source graph database project and we welcome contributions from the community to help users grow. Let's work together to make Nebula Graph a better graph database for the entire community.
 
 ## How to Contribute to Nebula Graph on GitHub
 
