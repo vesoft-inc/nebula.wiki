@@ -1,4 +1,12 @@
+<!-- TOC depthFrom:3 depthTo:3 -->
 
+- [Steps to submit a pull request](#steps-to-submit-a-pull-request)
+- [Credit Rules](#credit-rules)
+- [Definition of bug criticalness](#definition-of-bug-criticalness)
+- [How to Redeem Your Credits](#how-to-redeem-your-credits)
+- [Credit Change Log](#credit-change-log)
+
+<!-- /TOC -->
 Nebula Graph is an open-source graph database project and we welcome contributions from the community to help users grow. Let's work together to make Nebula Graph a better graph database for the entire community.
 
 ## How to Contribute to Nebula Graph on GitHub
@@ -11,13 +19,13 @@ There are two ways you can contribute, i.e.  `pull request` and `issue`
 1. Clone Nebula Graph's code to your own repo
 1. Make changes to the existing code or documentation, for example fixing a bug, commit a pull request for new features, add information to the docs, etc. When you're done updating the code or docs locally, commit the updates
 1. Go back to your own Nebula Graph repo and click the  `New pull request` button. Add a description to this change in the title and if this pull request is to fix an existing issue, then attach the link to the issue in the body.
-1. You will earn credits granted by Nebula Graph after successfully submitting a pull request. See [Contributor Credit Rules] for details.
+1. You will earn credits granted by Nebula Graph after successfully submitting a pull request. See [Contributor Credit Rules](#credit-rules) for details.
 
 New to GitHub and need a more detailed tutorial? Here's a step-by-step guide to show you [how to become a GitHub contributor in five minutes](https://nebula-graph.io/en/posts/how-to-be-a-github-contributor-in-five-minutes/).
 
 #### Raise an issue
 
-1. Please use the template below to raise an issue so that Nebula Graph staff can grade the issue as soon as they see it. We will grant credits to the issue raiser based on the level of the issue itself. See [Issue Grade Rules] for how we assign a level to each issue. See [Credit Rules] for the credits granted to each issue level.
+1. Please use the template below to raise an issue so that Nebula Graph staff can grade the issue as soon as they see it. We will grant credits to the issue raiser based on the level of the issue itself. See [Issue Grade Rules](#credit-rules) for how we assign a level to each issue. See [Credit Rules](#credit-rules) for the credits granted to each issue level.
 
 ```bash
 **Please check the FAQ documentation before raising an issue**
@@ -89,33 +97,59 @@ Nebula Graph has graded bugs based on its criticalness:
 
 Below is a list of redeemable gifts:
 
-| Nebula Graph Gifts |
-| :---: |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/notebook.jpg#alt=image) |
-| Nebula Graph Notebook: 8 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/cup.jpg#alt=image) |
-| Nebula Graph Mug: 5 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/bag.jpg#alt=image) |
-| Nebula Graph Handbag: 3 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/stickers.jpg#alt=image) |
-| Nebula Graph Stickers: 1 Point |
+#### Nebula Graph Notebook: 8 Points
 
-| Other Gifts | Other Gifts |
-| :---: | :---: |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/airpods.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/kindle.png#alt=image) |
-| AirPods:250 Points | KindlePaper White:205 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/filco.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/ikbc.png#alt=image) |
-| Filco Keyboard: 200 Points | IKBC Keyboard: 100 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/raspberry.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/magic.png#alt=image) |
-| Raspberry Pi 4B: 100 Points | Apple Magic Mouse: 90 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/sony.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/xiaomi.png#alt=image) |
-| Sony XB10 speaker: 80 Points | CHOETECH wireless charger: 10 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/404.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/nuoxi.png#alt=image) |
-| 404 Cap: 8 Points | iVoler laptop stand: 7 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/githubbag.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/githubstickers.png#alt=image) |
-| GitHub bag: 3 Points | GitHub stickers: 3 Points |
-| ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/duck.png#alt=image) | ![](https://nebula-blog.azureedge.net/nebula-blog/Draft/coming.png#alt=image) |
-| Debug duck: 1 Point | Please DM [@NebulaGraph](https://twitter.com/NebulaGraph) on Twitter for gifts |
+![](https://user-images.githubusercontent.com/57335825/79538635-51ebcd80-80b7-11ea-8b6d-17c82084b198.png)
+
+#### Nebula Graph Mug: 5 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537855-be65cd00-80b5-11ea-8f9d-c3fa7668d4dc.png)
+
+#### Nebula Graph Handbag: 3 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537819-a42bef00-80b5-11ea-8316-20b2d0cad06d.png)
+
+#### Nebula Graph Stickers: 1 Point
+
+![](https://user-images.githubusercontent.com/57335825/79537765-8494c680-80b5-11ea-89ba-d0afc2b9d260.png)
+
+#### AirPods: 250 Points
+
+![](https://user-images.githubusercontent.com/57335825/79536704-45657600-80b3-11ea-8c6c-1844d1f1238d.png)
+
+#### Kindle Paperwhite: 205 Points
+
+![](https://user-images.githubusercontent.com/57335825/79536816-83629a00-80b3-11ea-981e-3ef7c89d0dbd.png)
+
+#### Filco Keyboard: 200 Points
+
+![](https://user-images.githubusercontent.com/57335825/79536877-a42aef80-80b3-11ea-85d7-89e36781175b.png)
+
+#### IKBC Keyboard: 100 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537020-efdd9900-80b3-11ea-96a8-a240078ecd84.png)
+
+#### Raspberry Pi 4B: 100 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537085-1bf91a00-80b4-11ea-9897-41c3a7a90768.png)
+
+#### Apple Magic Mouse: 90 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537613-31bb0f00-80b5-11ea-8309-fa7a254c61ff.png)
+
+#### Sony XB10 speaker: 80 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537254-75614900-80b4-11ea-9f53-946429b4a5a1.png)
+
+#### CHOETECH wireless charger: 10 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537349-ae99b900-80b4-11ea-99e8-360bd32a38d2.png)
+
+#### iVoler laptop stand: 7 Points
+
+![](https://user-images.githubusercontent.com/57335825/79537436-d0933b80-80b4-11ea-85bb-42307fbca360.png)
+
+Please DM @NebulaGraph on Twitter for gifts
 
 ### Credit Change Log
 
@@ -157,3 +191,4 @@ Below is a list of redeemable gifts:
 | Activities | Credit Changes | Credit Balance |
 | :--- | ---: | ---: |
 | Found a defect-p3 bug [#893](https://github.com/vesoft-inc/nebula/pull/893) | +1 | 1 |
+
