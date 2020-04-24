@@ -1,6 +1,29 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
 
+## Pick of the 17th Week in 2020
+
+- `CONTAINS`: String Comparison Functions and Operators.
+
+   We supported string comparison operator `CONTAINS` now. `CONTAINS` performs string filtering at any position on the query results. It is case-sensitive and can be used with logical operators. `CONTAINS` makes the query more flexible. Combining `CONTAINS` and logical operators make searching in queries more accurate.
+
+   For example, the following query traverses teams vertex 107 served, filtering team names that contain "riors".
+
+   ```ngql
+   nebula> GO FROM 107 OVER serve WHERE $$.team.name CONTAINS "riors" YIELD $^.player.name, serve.start_year, serve.end_year, $$.team.name;
+
+   =====================================================================
+   | $^.player.name | serve.start_year | serve.end_year | $$.team.name |
+   =====================================================================
+   | Aron Baynes    | 2001             | 2009           | Warriors     |
+   ---------------------------------------------------------------------
+   ```
+
+- `Function`: Supported scientific notations. PR: https://github.com/vesoft-inc/nebula/pull/2079
+- `Client`: Upgraded Java client dependence Guava. PR: https://github.com/vesoft-inc/nebula-java/pull/86
+- `Tools`: Supported importing remote files in Nebula Importer. PR: https://github.com/vesoft-inc/nebula-importer/pull/64
+
+
 ## Pick of the 16th Week in 2020
 
 - [Chinese Forum is Online](https://discuss.nebula-graph.com.cn/)
