@@ -1,5 +1,79 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 20th Week in 2020
+
+- [Time-consuming task management](https://docs.nebula-graph.io/manual-EN/3.build-develop-and-administration/5.storage-service-administration/job-manager/)
+   The job here refers to the long tasks running at the storage layer. For example, compact and flush. The manager means to manage the jobs. For example, you can run, show, stop and recover jobs. We use the Job Manager to handle time-consuming tasks on the storage layer, such as compact and flush. You can use Job Manager to submit, stop, recover and show jobs. By listing the job statuses, you can enable or disenable jobs to improve efficiency and avoid resource occupancy of large jobs during peak hours. Moreover, you can count job information to perform more reasonable storage-related operations.
+
+   ```markdown
+   # Submit Jobs
+   ## Submit Compact Jobs
+   nebula> SUBMIT JOB COMPACT;
+   ==============
+   | New Job Id |
+   ==============
+   | 40         |
+   --------------
+   # Submit Flush Jobs
+   nebula> SUBMIT JOB FLUSH;
+   ==============
+   | New Job Id |
+   ==============
+   | 2          |
+   --------------
+   ```
+
+   If you can't submit jobs successfully, please check the availability of the storage HTTP servie via `curl "http://{storaged-ip}:12000/admin?space={test}&op=compact"`.
+
+   ```markdown
+   # Job Management
+   # List All Jobs Information
+   nebula> SHOW JOBS;
+   =============================================================================
+   | Job Id | Command       | Status   | Start Time        | Stop Time         |
+   =============================================================================
+   | 22     | flush test2   | failed   | 12/06/19 14:46:22 | 12/06/19 14:46:22 |
+   -----------------------------------------------------------------------------
+   | 23     | compact test2 | stopped  | 12/06/19 15:07:09 | 12/06/19 15:07:33 |
+   -----------------------------------------------------------------------------
+   | 24     | compact test2 | stopped  | 12/06/19 15:07:11 | 12/06/19 15:07:20 |
+   -----------------------------------------------------------------------------
+   | 25     | compact test2 | stopped  | 12/06/19 15:07:13 | 12/06/19 15:07:24 |
+   -----------------------------------------------------------------------------
+   ```
+
+   ```markdown
+   # List Single Job Information
+   nebula> SHOW JOB 40;
+   =====================================================================================
+   | Job Id(TaskId) | Command(Dest) | Status   | Start Time        | Stop Time         |
+   =====================================================================================
+   | 40             | flush nba     | finished | 12/17/19 17:21:30 | 12/17/19 17:21:30 |
+   -------------------------------------------------------------------------------------
+   | 40-0           | 192.168.8.5   | finished | 12/17/19 17:21:30 | 12/17/19 17:21:30 |
+   -------------------------------------------------------------------------------------
+   ```
+
+   ```markdown
+   # Stop Job
+   nebula> STOP JOB 22;
+   =========================
+   | STOP Result         |
+   =========================
+   | stop 1 jobs 2 tasks |
+   -------------------------
+   ```
+
+   ```markdown
+   # Re-Executes the Failed Jobs
+   nebula> RECOVER JOB;
+   =====================
+   | Recovered job num |
+   =====================
+   | 5 job recovered   |
+   ---------------------
+   ```
+
 
 ## Pick of the 17th Week in 2020
 
