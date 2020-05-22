@@ -3,7 +3,7 @@
 ## User Documentation
 - [Nebula Graph Documentation](https://docs.nebula-graph.io/)
 - [Nebula Graph 文档](https://docs.nebula-graph.com.cn/)
-- [FAQ](https://github.com/vesoft-inc/nebula/wiki/FAQ)
+- [FAQ](https://docs.nebula-graph.io/manual-EN/1.overview/2.quick-start/2.FAQ/)
 
 
 ## Architecture and Design
