@@ -8,7 +8,7 @@
 
 ## Architecture and Design
 - [Nebula Graph Architecture Overview](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Architecture-Overview)
-- [Storage Design](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/1.overview/3.design-and-architecture/2.storage-design.md)
+- [Storage Design](https://docs.nebula-graph.io/manual-EN/1.overview/3.design-and-architecture/2.storage-design/)
 - [Query Engine Overview](https://github.com/vesoft-inc/nebula/wiki/Query-Engine-Overview)
 
 ## Feature Introduction
