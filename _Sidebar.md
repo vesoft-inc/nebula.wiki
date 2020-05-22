@@ -1,8 +1,8 @@
 
 
 ## User Documentation
-- [Nebula Graph Documentation](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/README.md)
-- [Nebula Graph 文档](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-CN/README.md)
+- [Nebula Graph Documentation](https://docs.nebula-graph.io/)
+- [Nebula Graph 文档](https://docs.nebula-graph.com.cn/)
 - [FAQ](https://github.com/vesoft-inc/nebula/wiki/FAQ)
 
 
