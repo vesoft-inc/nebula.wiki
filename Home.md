@@ -2,8 +2,8 @@ Welcome to the **Nebula Graph** wiki! The wiki is comprised of the following sec
 
 - [**How to update Nebula Graph from RC3 to RC4**](https://docs.nebula-graph.io/manual-EN/5.appendix/upgrade-guide/)
 - **User Documentation**
-  - [English Manual](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-EN/README.md)
-  - [中文手册](https://github.com/vesoft-inc/nebula/blob/master/docs/manual-CN/README.md)
+  - [English Manual](https://docs.nebula-graph.io/)
+  - [中文手册](https://docs.nebula-graph.com.cn/)
 
 - **Architecture and Design**
 
