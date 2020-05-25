@@ -1,5 +1,19 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 21st Week in 2020
+
+- Introduction to Pipe
+
+Nebula Graph supports the pipe operation to nest sub-queries to form a statement. This marks one of the major differences between nGQL and SQL. On the left of `|` is the input, on the right of `|` is the output. Together with `YIELD`, you can specify the returned results.
+
+```ngql
+nebula> GO FROM 100 OVER follow YIELD follow._dst AS dstid, \
+        $$.player.name AS name | GO FROM $-.dstid OVER follow \
+        YIELD follow._dst, follow.degree, $-.name;
+```
+
+`$-` is the input. The output (i.e. the `dstid` and `Name` in the above example) of the previous query is the input (i.e. `$-.dstid`) of the next query. The alias name mentioned right after placeholder `$-` must be defined in the previous YIELD statement, such as the `dstid` or `Name` in the above example.
+
 ## Pick of the 20th Week in 2020
 
 - [Time-consuming task management](https://docs.nebula-graph.io/manual-EN/3.build-develop-and-administration/5.storage-service-administration/job-manager/)
