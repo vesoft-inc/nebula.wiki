@@ -1,5 +1,85 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 22nd Week in 2020
+
+- [Introduction to GO M TO N STEPS](https://github.com/vesoft-inc/nebula/pull/2091)
+
+Graph traversal is an important function in the graph database and you can traverse vertices with direct or indirect relationships. In Nebula Graph, we use the `GO` statement to traverse a graph.
+
+Based on the `GO N STEPS`, the newly added `GO M TO N STEPS` traverses from M to N hops. Same as `GO N STEPS`, `GO M TO N STEPS` supports reverse traversal, bi-direct traversal, and traversing from multiple vertices along multiple edges.
+
+When M is equal to N, `GO M TO N STEPS` is equivalent to `GO N STEPS`. The `GO M TO N STEPS` function simplifies the graph traversal operation that needs to be performed multiple times to a single command, which improves the efficiency of large-scale vertices filtering.
+
+Here are some examples:
+
+- Starting from 101 along with all the edge types, return 3 to 5 hops.
+
+```ngql
+nebula> GO 3 TO 5 STEPS FROM 101 OVER *
+================================================
+| follow._dst | serve._dst | e1._dst | e2._dst |
+================================================
+| 100         | 0          | 0       | 0       |
+------------------------------------------------
+| 101         | 0          | 0       | 0       |
+------------------------------------------------
+| 105         | 0          | 0       | 0       |
+------------------------------------------------
+| 0           | 200        | 0       | 0       |
+------------------------------------------------
+| 0           | 208        | 0       | 0       |
+------------------------------------------------
+| 0           | 218        | 0       | 0       |
+------------------------------------------------
+| 0           | 219        | 0       | 0       |
+------------------------------------------------
+| 0           | 221        | 0       | 0       |
+------------------------------------------------
+| 0           | 222        | 0       | 0       |
+------------------------------------------------
+| 0           | 204        | 0       | 0       |
+------------------------------------------------
+```
+
+- Traversing from 100 reversely along edge type follow, return 2 to 4 hops.
+
+```ngql
+nebula> GO 2 TO 4 STEPS FROM 100 OVER follow REVERSELY YIELD DISTINCT follow._dst;
+===============
+| follow._dst |
+===============
+| 133         |
+---------------
+| 105         |
+---------------
+| 140         |
+---------------
+```
+
+- Traversing from 101 bi-directly along edge type follow, return 4 to 5 hops.
+
+```ngql
+nebula> GO 4 TO 5 STEPS FROM 101 OVER follow BIDIRECT YIELD DISTINCT follow._dst;
+===============
+| follow._dst |
+===============
+| 100         |
+---------------
+| 102         |
+---------------
+| 104         |
+---------------
+| 105         |
+---------------
+| 107         |
+---------------
+| 113         |
+---------------
+| 121         |
+---------------
+```
+
+
 ## Pick of the 21st Week in 2020
 
 - Introduction to Pipe
