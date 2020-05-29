@@ -12,7 +12,7 @@ When M is equal to N, `GO M TO N STEPS` is equivalent to `GO N STEPS`. The `GO M
 
 Here are some examples:
 
-- Starting from 101 along with all the edge types, return 3 to 5 hops.
+- Starting from 101, traverse along with all the edge types, return 3 to 5 hops.
 
 ```ngql
 nebula> GO 3 TO 5 STEPS FROM 101 OVER *
