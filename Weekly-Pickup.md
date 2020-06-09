@@ -1,5 +1,80 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 23rd Week in 2020
+
+The `INSERT` statement is an important basic function in Nebula Graph to create data records. The `INSERT` statement supports inserting a vertex or edge. After creating the schema, you can use the `INSERT` statement to insert data. The `INSERT` statement supports batch insertion of data through a list. When the insert operation is performed multiple times on the same vertex or edge, only the last written values can be read. Nebula Graph allows inserting empty content, but when an error occurs in the `INSERT` statement, no data will be written.
+
+- [INSERT VERTEX](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/insert-vertex-syntax/)
+
+```bash
+# Insert a vertex with no properties
+nebula> INSERT VERTEX t1 () VALUES 10:();
+
+nebula> fetch prop on * 10;
+============
+| VertexID |
+============
+| 10       |
+------------
+Got 1 rows (Time spent: 995/1678 us)
+
+# Insert two vertices
+nebula> INSERT VERTEX t2 (name, age) VALUES 13:("n3", 12), 14:("n4", 8);
+
+nebula> fetch prop on t2 13,14;
+===============================
+| VertexID | t2.name | t2.age |
+===============================
+| 13       | n3      | 12     |
+-------------------------------
+| 14       | n4      | 8      |
+-------------------------------
+Got 2 rows (Time spent: 874/1507 us)
+
+# Insert a vertex with two tags
+nebula> INSERT VERTEX t1 (i1), t2(s2) VALUES 21: (321, "hello”);
+
+nebula> fetch prop on * 21;
+============================
+| VertexID | t1.i1 | t2.s2 |
+============================
+| 21       | 321   | hello |
+----------------------------
+Got 1 rows (Time spent: 820/1489 us)
+```
+
+- [INSERT EDGE](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/insert-edge-syntax/)
+
+```bash
+# Insert an edge with no properties
+nebula> CREATE EDGE e1 ();
+Execution succeeded (Time spent: 16.544/17.903 ms)
+
+nebula> INSERT EDGE e1() VALUES 10->11:()
+Execution succeeded (Time spent: 1.434/2.161 ms)
+
+nebula> fetch prop on e1 10->11;
+================================
+| e1._src | e1._dst | e1._rank |
+================================
+| 10      | 11      | 0        |
+--------------------------------
+Got 1 rows (Time spent: 9.65/11.269 ms)
+
+# Insert two edges
+nebula> INSERT EDGE e2 (name, age) VALUES 12->13:("n1", 1), 13->14:("n2", 2);
+
+nebula> fetch prop on e2 12 -> 13,13 -> 14;
+===================================================
+| e2._src | e2._dst | e2._rank | e2.name | e2.age |
+===================================================
+| 13      | 14      | 0        | n2      | 2      |
+---------------------------------------------------
+| 12      | 13      | 0        | n1      | 1      |
+---------------------------------------------------
+Got 2 rows (Time spent: 916/1579 us)
+```
+
 ## Pick of the 22nd Week in 2020
 
 - [Introduction to GO M TO N STEPS](https://github.com/vesoft-inc/nebula/pull/2091)
