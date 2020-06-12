@@ -1,5 +1,59 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 24th Week in 2020
+
+- [Introduction to UPSERT](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/upsert-syntax/)
+
+UPSERT is a combination of `INSERT` and `UPDATE`.
+
+If the vertex or edge does not exist, a new one will be created. The property columns not specified by the SET statement use the default values of the columns, if there are no default values, an error will be returned; If the vertex or edge exists and the `WHEN` condition is met, the vertex or edge will be updated. Otherwise, nothing will be done.
+
+`UPSERT` simplifies the validation of the existence of a vertex or edge before inserting new data. The performance of `UPSERT` is much lower than that of `INSERT`, so it is not suitable for large concurrent write scenarios.
+
+Following are some examples
+
+- In this example, we use tag _player_, no default values are specified for the tag.
+
+```sql
+nebula> SHOW CREATE TAG player;
+==========================================================================================
+| Tag    | Create Tag                                                                    |
+==========================================================================================
+| player | CREATE TAG player (
+  name string,
+  age int
+) ttl_duration = 0, ttl_col = "" |
+------------------------------------------------------------------------------------------
+Got 1 rows (Time spent: 1.024/1.973 ms)
+```
+
+- Insert vertex 100, then update its name and age property.
+
+```sql
+nebula> INSERT VERTEX player(name, age) VALUES 100:("Ben Simmons", 22);
+Execution succeeded (Time spent: 1.039/1.711 ms)
+
+nebula> UPSERT VERTEX 100 SET player.name = "Dwight Howard", player.age = $^.player.age + 11 WHEN $^.player.name == "Ben Simmons" && $^.player.age > 20 YIELD $^.player.name AS Name, $^.player.age AS Age;
+=======================
+| Name          | Age |
+=======================
+| Dwight Howard | 33  |
+-----------------------
+Got 1 rows (Time spent: 2.834/3.612 ms)
+
+```
+
+- Vertex 400 does not exist. When updating its age property with `INSERT`, an error is thrown for there is no default value for the age property.
+
+```sql
+nebula> FETCH PROP ON * 400;
+Execution succeeded (Time spent: 5.038/5.875 ms)
+
+nebula> UPSERT VERTEX 400 SET player.age = $^.player.age + 1;
+[ERROR (-8)]: Maybe vertex does not exist, part: 1, error code: -100!
+```
+
+
 ## Pick of the 23rd Week in 2020
 
 The `INSERT` statement is an important basic function in Nebula Graph to create data records. The `INSERT` statement supports inserting a vertex or edge. After creating the schema, you can use the `INSERT` statement to insert data. The `INSERT` statement supports batch insertion of data through a list. When the insert operation is performed multiple times on the same vertex or edge, only the last written values can be read. Nebula Graph allows inserting empty content, but when an error occurs in the `INSERT` statement, no data will be written.
