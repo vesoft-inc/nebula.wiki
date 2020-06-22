@@ -1,5 +1,86 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+
+## Pick of the 25th Week in 2020
+
+
+- [INDEX](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/1.data-definition-statements/)
+
+Indexes are built to fast process graph queries. Nebula Graph supports indexing, too. Different from relational databases, whose index is based on columns, Nebula graph indexes the properties of the tags or edge types.
+
+It the data is written after index creation, Nebula graph will automatically generate the index information. If data is written before index creation, you need to create the index for the original data with the REBUILD statement.
+
+In general, to ensure index utilization, we recommend creating a single property index, which is more flexible. However, for a certain business scenario, a composite index is more efficient.
+
+Create Index
+
+Create a Single Property Index
+
+```sql
+(user@nebula) [nba]> CREATE TAG INDEX player_index_0 on player(name);
+Execution succeeded (Time spent: 1.00587/1.00693 s)
+```
+
+Create a Composite Index
+
+```sql
+(user@nebula) [nba]> CREATE TAG INDEX player_index_1 on player(name,age);
+Execution succeeded (Time spent: 3.085/3.977 ms)
+```
+
+Show Indexes
+
+```sql
+(user@nebula) [nba]> SHOW TAG INDEXES;
+=============================
+| Index ID | Index Name     |
+=============================
+| 34       | player_index_0 |
+-----------------------------
+| 35       | player_index_1 |
+-----------------------------
+Got 2 rows (Time spent: 868/1704 us)
+```
+
+Describe Index
+
+```sql
+(user@nebula) [nba]> DESCRIBE TAG INDEX player_index_0;
+==================
+| Field | Type   |
+==================
+| name  | string |
+------------------
+Got 1 rows (Time spent: 771/1550 us)
+```
+
+Drop Index
+
+```sql
+(user@nebula) [nba]> DROP TAG INDEX player_index_1;
+Execution succeeded (Time spent: 2.09/2.768 ms)
+```
+
+Confirm the Previous Step
+
+```sql
+(user@nebula) [nba]> SHOW TAG INDEXES;
+=============================
+| Index ID | Index Name     |
+=============================
+| 34       | player_index_0 |
+-----------------------------
+Got 1 rows (Time spent: 575/1279 us)
+```
+
+Rebuild Index
+
+```sql
+(user@nebula) [nba]> REBUILD TAG INDEX player_index_0 OFFLINE;
+Execution succeeded (Time spent: 3.193/5.055 ms)
+```
+
+
 ## Pick of the 24th Week in 2020
 
 - [Introduction to UPSERT](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/upsert-syntax/)
