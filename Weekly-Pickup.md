@@ -1,5 +1,124 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 27th Week in 2020
+
+- [LOOKUP](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/lookup-syntax/)
+
+After creating or rebuilding the index, you can use `LOOKUP` to query data. The biggest advantage of using an index is not only the speed but also querying without the VID.
+
+The `LOOKUP` query returns the basic information of vertices or edges by default. You can specify the returned data by using the `YIELD` statement, such as the properties of the point or edge.
+
+Note: `WHERE` clause does not support the following operations in LOOKUP:
+
+1. $- and $^
+2. In relational expressions, expressions with field-names on both sides of the operator are not currently supported, such as (tagName.column1> tagName.column2)
+3. Nested AliasProp expressions in operation expressions and function expressions are not supported at this time.
+
+Now let's try some queries using an index.
+
+```markdown
+# Lookup player whose name is Marco Belinelli
+(user@nebula) [nba]>  LOOKUP ON player WHERE player.name == "Marco Belinelli";
+============
+| VertexID |
+============
+| 104      |
+------------
+```
+
+```markdown
+# Lookup player whose name is Marco Belinelli or whose age is greater than 40
+(user@nebula) [nba]>  LOOKUP ON player WHERE player.name == "Marco Belinelli" OR player.age > 40;
+============
+| VertexID |
+============
+| 140      |
+------------
+| 100      |
+------------
+| 136      |
+------------
+| 125      |
+------------
+| 148      |
+------------
+| 141      |
+------------
+| 104      |
+------------
+| 144      |
+------------
+| 127      |
+------------
+```
+
+Display the above vertices in Nebula Graph Studio.
+
+![image.png](https://cdn.nlark.com/yuque/0/2020/png/609616/1593761876330-7addfc9a-69a0-4fc9-8248-0bae092aa005.png#align=left&display=inline&height=1370&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1370&originWidth=2548&size=130364&status=done&style=none&width=2548)
+
+```markdown
+# Lookup player whose name is Marco Belinelli. And starting from it, traverse along edge serve to find his team.
+(user@nebula) [nba]> LOOKUP ON player WHERE player.name == "Marco Belinelli" YIELD player.name AS name | GO FROM $-.VertexID OVER serve YIELD $-.name, serve.start_year, serve.end_year, $$.team.name;
+======================================================================
+| $-.name         | serve.start_year | serve.end_year | $$.team.name |
+======================================================================
+| Marco Belinelli | 2007             | 2009           | Warriors     |
+----------------------------------------------------------------------
+| Marco Belinelli | 2015             | 2016           | Kings        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2009             | 2010           | Raptors      |
+----------------------------------------------------------------------
+| Marco Belinelli | 2018             | 2018           | 76ers        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2012             | 2013           | Bulls        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2017             | 2018           | Hawks        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2018             | 2019           | Spurs        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2010             | 2012           | Hornets      |
+----------------------------------------------------------------------
+| Marco Belinelli | 2013             | 2015           | Spurs        |
+----------------------------------------------------------------------
+| Marco Belinelli | 2016             | 2017           | Hornets      |
+----------------------------------------------------------------------
+```
+
+```markdown
+# The following example returns edges whose degree is 90.
+
+(user@nebula) [nba]> LOOKUP ON follow WHERE follow.degree == 90;
+=============================
+| SrcVID | DstVID | Ranking |
+=============================
+| 142    | 117    | 0       |
+-----------------------------
+| 118    | 120    | 0       |
+-----------------------------
+| 128    | 116    | 0       |
+-----------------------------
+| 138    | 115    | 0       |
+-----------------------------
+| 140    | 114    | 0       |
+-----------------------------
+| 133    | 114    | 0       |
+-----------------------------
+| 143    | 150    | 0       |
+-----------------------------
+| 136    | 117    | 0       |
+-----------------------------
+| 129    | 116    | 0       |
+-----------------------------
+| 121    | 116    | 0       |
+-----------------------------
+| 114    | 103    | 0       |
+-----------------------------
+| 127    | 114    | 0       |
+-----------------------------
+| 147    | 136    | 0       |
+-----------------------------
+```
+
 
 ## Pick of the 25th Week in 2020
 
