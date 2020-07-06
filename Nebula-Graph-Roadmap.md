@@ -1,6 +1,6 @@
 # Here's the roadmap for 2020:
 
-## 2020 H1 RoadMap
+## 2020 RoadMap
 
 - nGQL Features
   - Index (Q1) - almost done
@@ -42,7 +42,7 @@
 - [x] Limit
 - [x] DELETE VERTEX
 - [x] Get and Update the configuration options of meta/storage/graph
-- [ ] Index
+- [x] Index
 - [ ] Slow Query Log
 
 
@@ -86,13 +86,13 @@
 - [ ] Ansible
 - [ ] openCypher Support
 - [ ] Spark Support
-- [ ] Prometheus, Grafana
+- [x] Prometheus, Grafana
 
 
 ## CI/CD
-- [ ] CI/CD
-- [ ] Benchmark
+- [x] CI/CD
+- [x] Benchmark
 
 ## UI
 
-- [ ] Data visualization
+- [x] Data visualization
