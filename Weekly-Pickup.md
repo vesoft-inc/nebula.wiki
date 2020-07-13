@@ -114,7 +114,7 @@ Now let's try some queries using an index.
 
 Display the above vertices in Nebula Graph Studio.
 
-![image.png](https://cdn.nlark.com/yuque/0/2020/png/609616/1593761876330-7addfc9a-69a0-4fc9-8248-0bae092aa005.png#align=left&display=inline&height=1370&margin=%5Bobject%20Object%5D&name=image.png&originHeight=1370&originWidth=2548&size=130364&status=done&style=none&width=2548)
+<img width="1275" alt="studio" src="https://user-images.githubusercontent.com/67089682/87287478-bbe80780-c52c-11ea-9e0e-a2ed70ba09e8.png">
 
 ```markdown
 # Lookup player whose name is Marco Belinelli. And starting from it, traverse along edge serve to find his team.
