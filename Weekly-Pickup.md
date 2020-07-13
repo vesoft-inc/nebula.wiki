@@ -1,5 +1,65 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+# Pick of the 28th week in 2020
+
+- [Time-to-Live (TTL) Syntax](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/1.data-definition-statements/create-edge-syntax/#time-to-live_ttl_syntax)
+
+In Nebula, we provide a TTL function for tags or edges that need to be temporarily recorded, so that data can be automatically deleted after expiration.
+
+The TTL function needs to specify the start time (ttl_col) and Time-To-Live (ttl_duration). The start time (ttl_col) uses the UNIX timestamp format and supports the current time of the now function call, and the data type is int. If the current time is greater than the start time plus the Time-To-Live, the Tag or Edge will be discarded.
+
+Tips: The TTL function is conflicts with the Index function, and only one of them can be used for the same Tag or Edge.
+
+When a point has multiple tags, the TTL function only discards the tags with the TTL property, and other preperty under the point can also be queried at this time.
+
+For example:
+
+1. CREATE TAG tag1(a timestamp) ttl_col = "a", ttl_duration = 5;
+2. CREATE TAG tag2(a string);
+3. INSERT VERTEX tag1(a),tag2(a) values 200:(now(), "hello");
+4. fetch prop on * 200;
+
+<img width="1276" alt="28-1" src="https://user-images.githubusercontent.com/67089682/87284585-1aab8200-c529-11ea-9f64-dce68d7e8867.png">
+
+After 5 seconds querying again, point 200 tag 1 will disappeared.
+
+<img width="1279" alt="28-2png" src="https://user-images.githubusercontent.com/67089682/87284642-2ac36180-c529-11ea-8ffb-bf1182c63e2f.png">
+
+If the point has only one Tag with a TTL property, when a TTL expiration occurs, an empty result is returned.
+
+1. fetch prop on * 101;
+
+<img width="1269" alt="28-3" src="https://user-images.githubusercontent.com/67089682/87284709-4169b880-c529-11ea-9cb6-ce3b83eac14c.png">
+
+After 5 seconds, the tag 1 property of point 101 disappeared with no result.
+
+<img width="1274" alt="28-4" src="https://user-images.githubusercontent.com/67089682/87284758-51819800-c529-11ea-8249-3a1e0768d157.png">
+
+You can delete the TTL property of Tag or Edge by setting ttl_col to null or deleting this field. Seting ttl_col to be empty, the data will not expired.
+
+1. ALTER TAG tag1 ttl_col = "";
+2. INSERT VERTEX tag1(a),tag2(a) values 202:(now(), "hello");
+3. fetch prop on * 202;
+
+<img width="1274" alt="28-5" src="https://user-images.githubusercontent.com/67089682/87284798-5d6d5a00-c529-11ea-9436-174275abbd31.png">
+
+Delete the ttl_col field, the data does not expired.
+
+1. ALTER TAG tag1 DROP (a);
+2. INSERT VERTEX tag1(a),tag2(a) values 203:(now(), "hello");
+3. fetch prop on * 203;
+
+<img width="1271" alt="28-6" src="https://user-images.githubusercontent.com/67089682/87284853-6c540c80-c529-11ea-8d63-6cf40c1f3701.png">
+
+When ttl_duration is set to 0, the TTL function exists, but all data does not expired.
+
+1. ALTER TAG tag1 ttl_duration = 0;
+2. INSERT VERTEX tag1(a),tag2(a) values 204:(now(), "hello");
+3. fetch prop on * 204;
+
+<img width="1274" alt="28-7" src="https://user-images.githubusercontent.com/67089682/87284903-7a099200-c529-11ea-9980-bc0f39b9f04e.png">
+
+
 ## Pick of the 27th Week in 2020
 
 - [LOOKUP](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/lookup-syntax/)
