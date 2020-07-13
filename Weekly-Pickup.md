@@ -601,7 +601,7 @@ nebula> CREATE TAG icecream(made timestamp, temperature int)
       TTL_DURATION = 100, TTL_COL = "made"; --  Data expires after TTL_DURATION
 ```
 
-![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1587094594985-fefe77d7-8c97-482f-94ad-06ecb0cfde6f.png#align=left&display=inline&height=149&margin=%5Bobject%20Object%5D&name=image.png&originHeight=297&originWidth=772&size=50107&status=done&style=none&width=386)
+![carbon (2)](https://user-images.githubusercontent.com/67089682/87294294-1afe4a00-c536-11ea-9033-5bd3e4e2c90e.png)
 
 - `Doc`: We migrated all the docs to a new [repo](https://github.com/vesoft-inc/nebula-docs). Visit our repo or [Doc site](https://docs.nebula-graph.io/).
 
@@ -617,7 +617,7 @@ Nebula Graph Studio is a visualization web application that integrates data impo
 
 The Nebula Graph Studio 1.0.2-beta version supports displaying edge properties and tagging vertices in graph exploration, making the visualization more vivid.
 
-![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1586491625970-51a7930e-9b76-49e7-aedd-dec0208ce4dc.png#align=left&display=inline&height=806&name=image.png&originHeight=1612&originWidth=1870&size=197378&status=done&style=none&width=935)
+![lADPD26eMQMhyZDNAzTNBeM_1507_820 jpg_720x720g](https://user-images.githubusercontent.com/67089682/87294454-69abe400-c536-11ea-9f87-e1b1a69b09c5.jpg)
 
 - [Poll: What graph QL do you prefer?](https://discuss.nebula-graph.io/t/topic/433)
 
@@ -669,7 +669,8 @@ We redesigned our official site homepage, adding a blog column to it. We also ad
 
 - `Security`: Supported access control list (ACL). PR: https://github.com/vesoft-inc/nebula/pull/1842. See the example statements in the following picture. Doc PR: https://github.com/vesoft-inc/nebula/pull/1929.
 
-  ![image.png](https://cdn.nlark.com/yuque/0/2020/png/208152/1584678066576-3d3e3de1-c8f7-4e9e-a25e-0142b3cf303f.png#align=left&display=inline&height=140&name=image.png&originHeight=280&originWidth=644&size=42312&status=done&style=none&width=322)
+ ![carbon (2)的副本](https://user-images.githubusercontent.com/67089682/87294606-92cc7480-c536-11ea-89ac-eab4acf1bacd.png)
+
 
 - `Config`: We added production configurations for **Nebula Graph**. It's suggested to use in production. PR: https://github.com/vesoft-inc/nebula/pull/1908.
 
