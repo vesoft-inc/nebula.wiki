@@ -1,5 +1,48 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+# Pick of the 29th week in 2020
+
+- [Job Manager](https://docs.nebula-graph.io/manual-EN/3.build-develop-and-administration/5.storage-service-administration/job-manager/)
+
+There are some time-consuming tasks running at the storage layer of Nebula Graph. For such tasks, we provide Job Manager, a management tool, for releasing, managing, and querying the jobs.
+
+We currently provie Compact and Flush for task releasing. Compact is usually used to clear data that has been marked for deletion from the storage layer, and flush is used to write back the memfile in memory to the hard disk.
+
+Scenario #1: Release RocksDB Compact Task
+To release a RocksDB compact task, you can run the SUBMIT JOB COMPACT; command and a Job ID is returned, as shown in the following figure:
+
+<img width="1311" alt="29-1" src="https://user-images.githubusercontent.com/67089682/88149848-34d51680-cc33-11ea-80e9-7bafedad9c4c.png">
+
+To write the RocksDB memfile in the memory to the hard disk, you can run the SUBMIT JOB FLUSH; command and a Job ID is returned, as shown in the following figure:
+
+<img width="1311" alt="29-2" src="https://user-images.githubusercontent.com/67089682/88149965-5b934d00-cc33-11ea-9e90-bc0d3b4a4b32.png">
+
+Scenario #2: Query Tasks.
+In terms of task query, we support to list a single job or all jobs for task quering.
+To find all the jobs, you can run the SHOW JOBS; statement to do the full job query. All the job IDs are returned, as shown in the following figure：
+
+<img width="1325" alt="29-3" src="https://user-images.githubusercontent.com/67089682/88150081-7c5ba280-cc33-11ea-9259-85148ef85bfb.png">
+
+In this job list, you can see information such as Job ID, Task ID, commands and the landing nodes.
+
+After obtaining the specific ID of a job, you can use SHOW JOB JOB ID;  to query the details. From the job details, you can get the Task ID of each task. Generally, each node for the storaged service has one Task ID, so the number of Task IDs depends on the number of nodes for the storaged service
+
+
+<img width="1314" alt="29-4" src="https://user-images.githubusercontent.com/67089682/88150183-a3b26f80-cc33-11ea-9437-50b5d7faf819.png">
+
+
+STOP JOB <JOB ID>; can be used to suspend ongoing tasks.
+
+
+<img width="1314" alt="29-5png" src="https://user-images.githubusercontent.com/67089682/88150921-99dd3c00-cc34-11ea-9efd-b00830ad0f6f.png">
+
+
+You can also use RECOVER JOB; to resume suspended tasks.
+
+
+<img width="1318" alt="29-6" src="https://user-images.githubusercontent.com/67089682/88151045-c3966300-cc34-11ea-83d0-f1ca7f14dafc.png">
+
+
 # Pick of the 28th week in 2020
 
 - [Time-to-Live (TTL) Syntax](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/1.data-definition-statements/create-edge-syntax/#time-to-live_ttl_syntax)
@@ -24,9 +67,12 @@ You can see there are two tags attached to the Vertex 200 and the lifespan for p
 
 <img width="1276" alt="28-1" src="https://user-images.githubusercontent.com/67089682/87284585-1aab8200-c529-11ea-9f64-dce68d7e8867.png">
 
+
 Fetch the properties on Vertex 200 after five seconds, only tag2 is returned:
 
+
 <img width="1279" alt="28-2png" src="https://user-images.githubusercontent.com/67089682/87284642-2ac36180-c529-11ea-8ffb-bf1182c63e2f.png">
+
 
 Scenarios #2: When a vertex has only one Tag with a TTL property;
 
@@ -34,11 +80,15 @@ Fetch properties on Vertex 101 and the tag1 is returned:
 
 1. fetch prop on * 101;
 
+
 <img width="1269" alt="28-3" src="https://user-images.githubusercontent.com/67089682/87284709-4169b880-c529-11ea-9cb6-ce3b83eac14c.png">
+
 
 Query properties on Vertex 101 again after five seconds, no result is returned because the data is expired.
 
+
 <img width="1274" alt="28-4" src="https://user-images.githubusercontent.com/67089682/87284758-51819800-c529-11ea-8249-3a1e0768d157.png">
+
 
 You can delete the TTL property of a Tag or Edge by setting ttl_col to null or deleting this field. Setting ttl_col to null means the data will not expire. See the example code below:
 
