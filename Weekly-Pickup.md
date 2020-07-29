@@ -1,12 +1,49 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+# Pick of the 30th week in 2020
+
+- [New features of the `FETCH` syntax](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/fetch-syntax/)
+
+This week, the `FETCH` syntax has been armed with new features that let you retrieve the properties of multiple vertices for all their tags and facilitate your query for properties of multiple vertices further. 
+
+In Nebula Graph, the `FETCH` syntax is used to query the properties of a vertex or an edge. Together with the variable and the pipe features, its new features make the `FETCH` syntax more powerful in querying the properties of vertices.
+
+Now, let's see what the `FETCH` syntax is able to do.
+
+## Scenario 1: Retrieve all the properties from vertices for all their tags
+
+For example, we have two vertices and their IDs are 21 and 20 and we want to query all the properties of both vertices for all their tags and order the result by vertex ID. We cannot do that before, because the `FETCH` syntax cannot be used to retrieve properties from multiple vertices for more than one tag. But now, we can use the `FETCH PROP ON * 21, 20;` statement to get it done, as shown in the following figure. 
+
+<img width="1311" alt="new feature_fetch all properties of multiple vertices" src="https://user-images.githubusercontent.com/61895496/88745906-ba9a1a00-d17d-11ea-86c4-0bcc18610ec6.png">
+
+Before this update, when you used the `FETCH` syntax to retrieve the properties from two vertices for two tags, such as `FETCH PROP ON t1, t2 20, 21;` as shown in the following figure, an error was returned. 
+
+<img width="1311" alt="fetch the properties of two vertices for two tags" src="https://user-images.githubusercontent.com/61895496/88745920-c84f9f80-d17d-11ea-8e2e-2731986e6144.png">
+
+## Scenario 2: Use pipe to pass vertex IDs
+
+Now the `FETCH` syntax supports querying properties based on vertex IDs that were passed by the PIPE ( `|` ) feature. For example, run the `YIELD 20 AS id | FETCH PROP ON t2 $-.id;` statement to pass the `id` variable as the input of the `FETCH` statement, as shown in the following figure. 
+
+With this new feature, you can use the `GO` syntax and the `FETCH` syntax in one statement. 
+
+<img width="1311" alt="use pipe to pass vertex Ids" src="https://user-images.githubusercontent.com/61895496/88746271-c508e380-d17e-11ea-80b8-34b53fec7788.png">
+
+## Scenario 3: Use a variable to store vertex IDs
+This update enables you to store the queried vertex IDs as a variable and then retrieve the properties from the vertices for multiple tags by using the variable. For example, run the statements as follows and you will get the properties for the vertex (vid 20), as shown in the following figure. 
+```
+$var = YIELD 20 AS id;
+FETCH PROP ON t2, t3 $var.id; 
+```
+
+<img width="1311" alt="use a variable to store vertex Ids" src="https://user-images.githubusercontent.com/61895496/88746326-e1a51b80-d17e-11ea-86f1-c85dde9d9c85.png">
+
 # Pick of the 29th week in 2020
 
 - [Job Manager](https://docs.nebula-graph.io/manual-EN/3.build-develop-and-administration/5.storage-service-administration/job-manager/)
 
 There are some time-consuming tasks running at the storage layer of Nebula Graph. For such tasks, we provide Job Manager, a management tool, for releasing, managing, and querying the jobs.
 
-We currently provie Compact and Flush for task releasing. Compact is usually used to clear data that has been marked for deletion from the storage layer, and flush is used to write back the memfile in memory to the hard disk.
+We currently provide Compact and Flush for task releasing. Compact is usually used to clear data that has been marked for deletion from the storage layer, and flush is used to write back the memfile in memory to the hard disk.
 
 Scenario #1: Release RocksDB Compact Task
 To release a RocksDB compact task, you can run the SUBMIT JOB COMPACT; command and a Job ID is returned, as shown in the following figure:
@@ -18,7 +55,7 @@ To write the RocksDB memfile in the memory to the hard disk, you can run the SUB
 <img width="1311" alt="29-2" src="https://user-images.githubusercontent.com/67089682/88149965-5b934d00-cc33-11ea-9e90-bc0d3b4a4b32.png">
 
 Scenario #2: Query Tasks.
-In terms of task query, we support to list a single job or all jobs for task quering.
+In terms of task query, we support to list a single job or all jobs for task querying.
 To find all the jobs, you can run the SHOW JOBS; statement to do the full job query. All the job IDs are returned, as shown in the following figure：
 
 <img width="1325" alt="29-3" src="https://user-images.githubusercontent.com/67089682/88150081-7c5ba280-cc33-11ea-9259-85148ef85bfb.png">
@@ -56,7 +93,7 @@ Pro Tip: The TTL function and the Index function cannot be used for a single Tag
 Below are several common use cases where TTL is used.
 
 Scenario #1: When a vertex has multiple tags.
-When a vertex has multiple tags, only the one with the TTL property is discarded. The other preperties of this vertex can be accessed. See the below example:
+When a vertex has multiple tags, only the one with the TTL property is discarded. The other properties of this vertex can be accessed. See the below example:
 
 1. CREATE TAG tag1(a timestamp) ttl_col = "a", ttl_duration = 5;
 2. CREATE TAG tag2(a string);
@@ -562,7 +599,7 @@ nebula> GO FROM 100 OVER follow YIELD follow._dst AS dstid, \
    --------------
    ```
 
-   If you can't submit jobs successfully, please check the availability of the storage HTTP servie via `curl "http://{storaged-ip}:12000/admin?space={test}&op=compact"`.
+   If you can't submit jobs successfully, please check the availability of the storage HTTP service via `curl "http://{storaged-ip}:12000/admin?space={test}&op=compact"`.
 
    ```markdown
    # Job Management
@@ -700,9 +737,9 @@ Execution succeeded
 
 - [Released RC4](https://nebula-graph.io/cn/posts/nebula-graph-rc4-release-note/)
 
-The [RC4](https://github.com/vesoft-inc/nebula/releases/tag/v1.0.0-rc4) version supports INDEX, you can query the indexed data with `LOOKUP ON`. RC4 provides space-based access control and ACL authentication. For maitainence, we supported the monitor system by connecting `Nebula Stats Exporter` with Grafana and Prometheus.
+The [RC4](https://github.com/vesoft-inc/nebula/releases/tag/v1.0.0-rc4) version supports INDEX, you can query the indexed data with `LOOKUP ON`. RC4 provides space-based access control and ACL authentication. For maintenance, we supported the monitor system by connecting `Nebula Stats Exporter` with Grafana and Prometheus.
 
-- [Rleased Official Site 2.0](https://nebula-graph.io/en/)
+- [Released Official Site 2.0](https://nebula-graph.io/en/)
 
 We redesigned our official site homepage, adding a blog column to it. We also added labels for our blogs to tag different topics. If you want a new tag, tell us on our [forum](https://discuss.nebula-graph.io/).
 
@@ -882,7 +919,9 @@ nebula> CREATE SPACE my_space_4(partition_num=10, replica_factor=1, charset = ut
   - User Manual: https://github.com/vesoft-inc/nebula-web-docker/blob/master/docs/nebula-graph-studio-user-guide.md
 - Adding batch scanning interface in `storage`. PR: https://github.com/vesoft-inc/nebula/pull/1381
 - `nGQL`: Returning vertex ID, edge src, dst and rank in `FETCH PROP`.
+
   ![image](https://user-images.githubusercontent.com/42762957/72588142-52e35680-3932-11ea-9b0c-2ba9a736b24f.png)
+  
   ![image](https://user-images.githubusercontent.com/42762957/72588161-62fb3600-3932-11ea-9d55-182fdca88d60.png)
   
 ```
@@ -937,5 +976,3 @@ Implemented index in storage and query engine so you can create index for tag/ed
 - Optimization of the pushing down filters. Label: `optimization`. Details please refer to the [PR link](https://github.com/vesoft-inc/nebula/pull/947)
 - Supporting for obtaining the metrics of the graphd. Label: `Graph`. Details please refer to the [PR link](https://github.com/vesoft-inc/nebula/pull/1451)
 - Supporting Clang compiler for Ubuntu. Label: `compiling`. Details please refer to the [PR link](https://github.com/vesoft-inc/nebula/pull/1484)
-
-
