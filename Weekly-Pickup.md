@@ -1,8 +1,6 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
-# Pick of the 32nd week in 2020
-
-## Nebula Graph Updates
+## Pick of the 32nd week in 2020
 
 Here are some updates in the last week: 
 
@@ -16,17 +14,17 @@ Here are some updates in the last week:
 
 * Restructured `VertexHolder::getDefaultProp`, improving the performance of retrieving the default value of a property. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2249
 
-# Pick of the 31st week in 2020
+## Pick of the 31st week in 2020
 
 * [GO syntax supports input of the int type for graph traversal](https://github.com/vesoft-inc/nebula/pull/2225)
 
 Now you can use the GO syntax in Nebula Graph to retrieve data by passing a value of the int type. This update empowers you to traverse a graph in more scenarios and improves query performance by simplifying the query operation. 
 
-## Applicable scenario
+### Applicable scenario
 
 Vertex A has a property of the timestamp type for one TAG; and Vertex B uses Vertex A's timestamp property value as its VID for another TAG. With the new feature of the GO syntax, you can use the FETCH or the LOOKUP syntax to filter vertices and then pass the timestamp property values as the input of the GO statement to query the records at the specified time point. 
 
-## Example
+### Example
 
 Now let's use an example to show the benefits of the new feature. 
 
@@ -82,7 +80,7 @@ FETCH PROP ON * 730 YIELD t4.action_time AS timeid | GO FROM $-.timeid OVER play
 
 <img width="1311" alt="fetch the action_time property of both vertices for the t4 tag" src="https://user-images.githubusercontent.com/61895496/89596070-e35e9580-d888-11ea-8e8c-76c7c1a62224.png">
 
-# Pick of the 30th week in 2020
+## Pick of the 30th week in 2020
 
 - [New features of the `FETCH` syntax](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/2.data-query-and-manipulation-statements/fetch-syntax/)
 
@@ -92,7 +90,7 @@ In Nebula Graph, the `FETCH` syntax is used to query the properties of a vertex
 
 Now, let's see what the `FETCH` syntax is able to do.
 
-## Scenario 1: Retrieve all the properties from vertices for all their tags
+### Scenario 1: Retrieve all the properties from vertices for all their tags
 
 For example, we have two vertices and their IDs are 21 and 20 and we want to query all the properties of both vertices for all their tags and order the result by vertex ID. We cannot do that before, because the `FETCH` syntax cannot be used to retrieve properties from multiple vertices for more than one tag. But now, we can use the `FETCH PROP ON * 21, 20;` statement to get it done, as shown in the following figure. 
 
@@ -102,7 +100,7 @@ Before this update, when you used the `FETCH` syntax to retrieve the properties
 
 <img width="1311" alt="fetch the properties of two vertices for two tags" src="https://user-images.githubusercontent.com/61895496/88745920-c84f9f80-d17d-11ea-8e2e-2731986e6144.png">
 
-## Scenario 2: Use pipe to pass vertex IDs
+### Scenario 2: Use pipe to pass vertex IDs
 
 Now the `FETCH` syntax supports querying properties based on vertex IDs that were passed by the PIPE ( `|` ) feature. For example, run the `YIELD 20 AS id | FETCH PROP ON t2 $-.id;` statement to pass the `id` variable as the input of the `FETCH` statement, as shown in the following figure. 
 
@@ -110,7 +108,7 @@ With this new feature, you can use the `GO` syntax and the `FETCH` syntax in o
 
 <img width="1311" alt="use pipe to pass vertex Ids" src="https://user-images.githubusercontent.com/61895496/88746271-c508e380-d17e-11ea-80b8-34b53fec7788.png">
 
-## Scenario 3: Use a variable to store vertex IDs
+### Scenario 3: Use a variable to store vertex IDs
 This update enables you to store the queried vertex IDs as a variable and then retrieve the properties from the vertices for multiple tags by using the variable. For example, run the statements as follows and you will get the properties for the vertex (vid 20), as shown in the following figure. 
 ```
 $var = YIELD 20 AS id;
@@ -119,7 +117,7 @@ FETCH PROP ON t2, t3 $var.id;
 
 <img width="1311" alt="use a variable to store vertex Ids" src="https://user-images.githubusercontent.com/61895496/88746326-e1a51b80-d17e-11ea-86f1-c85dde9d9c85.png">
 
-# Pick of the 29th week in 2020
+## Pick of the 29th week in 2020
 
 - [Job Manager](https://docs.nebula-graph.io/manual-EN/3.build-develop-and-administration/5.storage-service-administration/job-manager/)
 
@@ -162,7 +160,7 @@ You can also use RECOVER JOB; to resume suspended tasks.
 <img width="1318" alt="29-6" src="https://user-images.githubusercontent.com/67089682/88151045-c3966300-cc34-11ea-83d0-f1ca7f14dafc.png">
 
 
-# Pick of the 28th week in 2020
+## Pick of the 28th week in 2020
 
 - [Time-to-Live (TTL) Syntax](https://docs.nebula-graph.io/manual-EN/2.query-language/4.statement-syntax/1.data-definition-statements/create-edge-syntax/#time-to-live_ttl_syntax)
 
