@@ -18,5 +18,5 @@
 - [Weekly Pickup](https://github.com/vesoft-inc/nebula/wiki/Weekly-Pickup)
 
 ## Roadmap
-- [Nebula Graph Roadmap](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap)
+- [Nebula Graph Roadmap 2020](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-2020)
 - [Nebula Graph Roadmap RC3 (2019.12.30)](https://github.com/vesoft-inc/nebula/wiki/Nebula-Graph-Roadmap-RC3)
