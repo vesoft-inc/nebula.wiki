@@ -2,8 +2,6 @@ Weekly Pickup will select major product updates from [GitHub](https://github.com
 
 # Pick of the 33rd week in 2020
 
-## Nebula Graph Updates
-
 The updates of Nebula in the last week: 
 
 * Optimizes the GO syntax. The query performance of a GO statement is optimized by allocating memory in advance, avoiding string copy, and so on. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2268, which is contributed by @xuguruogu
