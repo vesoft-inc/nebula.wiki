@@ -1,5 +1,19 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+# Pick of the 33rd week in 2020
+
+## Nebula Graph Updates
+
+The updates of Nebula in the last week: 
+
+* Optimizes the GO syntax. The query performance of a GO statement is optimized by allocating memory in advance, avoiding string copy, and so on. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2268, which is contributed by @xuguruogu
+* Fixed the bug that the logs cannot be output because of the second try of starting the meta, storage, or graph service. For more information, check these pull requests: 
+https://github.com/vesoft-inc/nebula/pull/2289 and 
+https://github.com/vesoft-inc/nebula/pull/2278
+* Fixed the bug that the validity of the raft lease may be incorrect when replica_factor is set to 1. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2276
+* Fixed the bug during compiling of JNI. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2271
+
+
 ## Pick of the 32nd week in 2020
 
 Here are some updates in the last week: 
