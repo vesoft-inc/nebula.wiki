@@ -1,8 +1,35 @@
 Weekly Pickup will select major product updates from [GitHub](https://github.com/vesoft-inc/nebula) issues and pr for you. Welcome to follow us on [GitHub](https://github.com/vesoft-inc/nebula) so that you'll be the first to know our latest updates.
 
+## Pick of the 34th week in 2020
+
+### Events of the Week
+
+- [Release of Studio v1.1.0-beta](https://github.com/vesoft-inc/nebula-web-docker)
+
+Studio v1.1.0-beta was uncovered with a major feature: supporting the `LOOKUP` syntax. Besides, it is also armed with these updates:
+
+- On Explore:
+  - Supports vertex query by Index
+  - Supports pre-processing data to generate a VID for a vertex query
+- On Console
+  - Supports importing results of vertex query into Explore for visualized graph exploration
+- Bug fixes
+  - Fixed the bug that the console cannot correctly display the result for a vertex query for a boolean property
+
+You are more than welcome to give Studio a shot and raise issues. Here is where you can get it: [https://github.com/vesoft-inc/nebula-web-docker](https://github.com/vesoft-inc/nebula-web-docker)
+
+### Nebula Graph Updates
+
+The updates of the Nebula Graph in the last week:
+
+- When a query is partially successful, a warning message will appear to keep users informed of the failure. For more information, check this pull request: [https://github.com/vesoft-inc/nebula/pull/2290](https://github.com/vesoft-inc/nebula/pull/2290)
+- Some configuration options are added for dynamically configuring RocksDB. For more information, check this pull request: [https://github.com/vesoft-inc/nebula/pull/2291](https://github.com/vesoft-inc/nebula/pull/2291), which is contributed by [@chenxu14](https://github.com/chenxu14)
+- Fixed the bug that multiple services cannot be started on the same node in some cases. For more information, check this pull request: [https://github.com/vesoft-inc/nebula/pull/2289](https://github.com/vesoft-inc/nebula/pull/2289)
+- The snapshot design is enhanced. Snapshots are created only when necessary and the performance is improved. For more information, check this pull request: [https://github.com/vesoft-inc/nebula/pull/2287](https://github.com/vesoft-inc/nebula/pull/2287)
+
 ## Pick of the 33rd week in 2020
 
-The updates of Nebula in the last week: 
+The updates of the Nebula Graph in the last week: 
 
 * Optimizes the GO syntax. The query performance of a GO statement is optimized by allocating memory in advance, avoiding string copy, and so on. For more information, check this pull request: https://github.com/vesoft-inc/nebula/pull/2268, which is contributed by @xuguruogu
 * Fixed the bug that the logs cannot be output because of the second try of starting the meta, storage, or graph service. For more information, check these pull requests: 
