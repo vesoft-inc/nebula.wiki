@@ -2,97 +2,32 @@
 
 ## 2020 RoadMap
 
-- nGQL Features
-  - Index (Q1) - almost done
+- Features
+  - Index (Q1) - done
   - TTL (Q1) - done
-  - Support truncate space to delete the data inside a space (Q1) - almost done
-  - bidirectional traversal (Q1) - almost done
+  - bidirectional traversal (Q1) - done
   - Sampling (Q1)
-  - OpenCypher (Q2) 
   - Subgraph (Q2)
+  - Find path (Q2)
   - String key (Q2)
   - NULL Support (Q2)
-
-- Query Engine
   - Profiling (Q2)
   - Execution Plan (Q2)
+  - Full-text Index (Q2)
+  - select count(*) (Q2)
+
+- OpenCypher
+  - match (Q2)
 
 - Storage Engine
   - Task Manager (Q2)
   - More OLAP Interfaces (Q2)
-- Integrations
-  - Monitor (Q1) - almost done
-  - Kubernetes (Q1)
 
-- SaaS - Nebula Cloud (Q2)
+- Integrations
+  - Monitor (Q1) - done
+  - Kubernetes (Q2)
+
+- SaaS - Nebula Cloud (Q1)
 - Nebula Graph Studio 1.1 (Q1)
 - Session && ACL (Q1)
-- Benchmark (Q2)
-
-
-# Here's the roadmap for 2019:
-
-- [x] Graph traversal (`GO` statement)
-- [x] User Define Variables
-- [x] PIPE
-- [x] Field Alias
-- [x] FETCH tag/edge properties
-- [x] GROUP BY
-- [x] ORDER BY
-- [x] Limit
-- [x] DELETE VERTEX
-- [x] Get and Update the configuration options of meta/storage/graph
-- [x] Index
-- [ ] Slow Query Log
-
-
-## Geospatial Queries
-
-- [ ] Nearby
-- [ ] Within
-- [ ] Contains
-- [ ] Intersects
-
-## Algorithm
-
-- [x] Shortest path
-- [ ] Shortest path with filter
-- [x] All path
-- [ ] All path with filter
-- [ ] Random Walk
-- [ ] Subgraph Identification
-
-## Official Clients
-
-- [ ] Cpp
-- [x] Java
-- [x] Python
-- [x] Go
-
-## Storage
-
-- [x] PUT/GET interface in storage engine
-- [ ] Graph interface in storage
-- [x] Scaling out/in
-- [x] Load balance
-- [x] Snapshot
-
-## Tools && Admin
-
-- [x] CSV Importer
-- [ ] SST Generator
-- [x] HDFS Importer
-- [ ] Neo4j Importer
-- [ ] Ansible
-- [ ] openCypher Support
-- [ ] Spark Support
-- [x] Prometheus, Grafana
-
-
-## CI/CD
-- [x] CI/CD
-- [x] Benchmark
-
-## UI
-
-- [x] Data visualization
+- Benchmark (Q1)
