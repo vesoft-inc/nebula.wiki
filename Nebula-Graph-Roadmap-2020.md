@@ -15,6 +15,7 @@
   - Execution Plan (Q2)
   - Full-text Index (Q2)
   - select count(*) (Q2)
+  - back up & restore (Q2)
 
 - OpenCypher
   - match (Q2)
