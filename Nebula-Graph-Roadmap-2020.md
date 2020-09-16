@@ -6,7 +6,7 @@
   - Index (Q1) - done
   - TTL (Q1) - done
   - bidirectional traversal (Q1) - done
-  - Sampling (Q1)
+  - Sampling (Q1) - done
   - Subgraph (Q2)
   - Find path (Q2)
   - String key (Q2)
@@ -28,7 +28,7 @@
   - Monitor (Q1) - done
   - Kubernetes (Q2)
 
-- SaaS - Nebula Cloud (Q1)
-- Nebula Graph Studio 1.1 (Q1)
-- Session && ACL (Q1)
-- Benchmark (Q1)
+- SaaS - Nebula Cloud (Q1) - done
+- Nebula Graph Studio 1.1 (Q1) - done
+- Session && ACL (Q1) - done
+- Benchmark (Q1) - done
